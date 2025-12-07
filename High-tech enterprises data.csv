@@ -1,0 +1,2171 @@
+FIRM;YEAR;FA;PS;BASIC-KSS;BASIC-KSD;APPLIED-KSS;APPLIED-KSD;CS-YEAR;MAA-YEAR;OP;QUAN-BTI;QUAL-BTI
+Anhui Jianghuai Automobile Co., Ltd.;2010;23;0;0;0;4,375;0,64;0;0;0;8;63
+Anhui Jianghuai Automobile Co., Ltd.;2011;23;8;0,133333333;0,625;5,033333333;0,956;0;0;0;30;125
+Anhui Jianghuai Automobile Co., Ltd.;2012;23;38;0,084210526;0,40625;5,747368421;0,973;0;0;0;95;537
+Anhui Jianghuai Automobile Co., Ltd.;2013;23;133;0,126582278;0,725;6,110759494;0,9744;0;1;0;316;1466
+Anhui Jianghuai Automobile Co., Ltd.;2014;23;449;0,110320285;0,590010406;6,236654804;0,9679;0;0;0;562;2168
+Anhui Jianghuai Automobile Co., Ltd.;2015;23;1011;0,125603865;0,734097633;5,845410628;0,97433;0;0;0;828;2882
+Anhui Jianghuai Automobile Co., Ltd.;2016;23;1839;0,099033816;0,743604997;5,671497585;0,96664;0;0;0;414;1490
+Anhui Jianghuai Automobile Co., Ltd.;2017;23;2253;0;0;0;0;0;1;0;0;0
+Anhui Jianghuai Automobile Co., Ltd.;2018;23;2253;0;0;0;0;0;1;0;0;0
+Anhui Jianghuai Automobile Co., Ltd.;2019;23;2253;0;0;0;0;0;1;0;0;0
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2010;15;0;0;0;3;0,7778;0;0;0;2;4
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2011;15;2;0;0;7,333333333;0,376;0;0;0;3;4
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2012;15;5;0;0;4,9;0,7384;0;0;0;40;103
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2013;15;45;0;0;6,470588235;0,842;0;0;0;17;49
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2014;15;62;0,130434783;0,444444444;6,391304348;0,812347;0;0;0;23;50
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2015;15;85;0,2;0;5,8;0,4566;0;0;0;5;22
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2016;15;90;0;0;5,307692308;0,6797;0;0;0;13;41
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2017;15;103;0,181818182;0,5;2,454545455;0,7572;0;0;0;11;13
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2018;15;114;0;0;1,888888889;0,2145;0;0;0;9;2
+Anhui Airtect New Energy Special Vehicle Co., Ltd.;2019;15;123;0;0;7,84;0,7071;0;0;0;25;10
+Anhui Ankai Automobile Co., Ltd.;2010;25;0;1;0,444444444;5,666666667;0,84;1;0;1;3;4
+Anhui Ankai Automobile Co., Ltd.;2011;25;3;0,2;0;5,4;0,82;0;1;0;5;32
+Anhui Ankai Automobile Co., Ltd.;2012;25;8;0,333333333;0,5;5,333333333;0,9346;0;0;0;12;68
+Anhui Ankai Automobile Co., Ltd.;2013;25;20;0,214285714;0,722222222;5,857142857;0,9326;0;0;0;28;105
+Anhui Ankai Automobile Co., Ltd.;2014;25;48;0,054545455;0,666666667;6,563636364;0,9593;0;1;0;55;255
+Anhui Ankai Automobile Co., Ltd.;2015;25;103;0,027027027;0;6,369369369;0,948;0;0;0;111;246
+Anhui Ankai Automobile Co., Ltd.;2016;25;214;0,058823529;0,46;6,4;0,9588;0;0;0;170;219
+Anhui Ankai Automobile Co., Ltd.;2017;25;384;0,017857143;0,5;2,214285714;0,9611;0;0;0;112;170
+Anhui Ankai Automobile Co., Ltd.;2018;25;496;0,043103448;0,56;2,474137931;0,9509;0;1;0;116;142
+Anhui Ankai Automobile Co., Ltd.;2019;25;612;0,074468085;0,244897959;4,361702128;0,9633;0;0;0;94;71
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2010;18;0;0;0;0;0;0;0;0;0;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2011;18;0;0;0;0;0;0;0;0;0;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2012;18;0;0;0;0;0;0;0;0;0;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2013;18;1;0;0;0;0;0;0;0;1;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2014;18;1;0;0;0;0;0;0;0;0;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2015;18;1;0;0;5,142857143;0,8812;0;0;0;7;4
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2016;18;8;0;0;4,5;0,7654;0;0;0;4;27
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2017;18;12;0;0;0;0;0;0;0;10;5
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2018;18;22;0;0;0;0;0;0;0;0;0
+Anhui Guangtong Automobile Manufacturing Co., Ltd.;2019;18;22;0;0;0;0;0;0;0;0;0
+Anhui Hualing Automobile Co., Ltd.;2010;15;0;0,5;0;3,5;0,44898;0;0;0;2;5
+Anhui Hualing Automobile Co., Ltd.;2011;15;2;0,125;0;4,625;0,238281;1;1;6;8;12
+Anhui Hualing Automobile Co., Ltd.;2012;15;10;0,1875;0,49382716;6,354166667;0,941897;0;0;0;48;113
+Anhui Hualing Automobile Co., Ltd.;2013;15;58;0,066666667;0;6,8;0,901192;0;0;0;15;35
+Anhui Hualing Automobile Co., Ltd.;2014;15;73;0;0;6,785714286;0,933629;0;0;0;14;24
+Anhui Hualing Automobile Co., Ltd.;2015;15;87;0;0;7,888888889;0,898631;0;0;0;9;12
+Anhui Hualing Automobile Co., Ltd.;2016;15;96;0;0;6,3;0,944067;0;0;0;20;37
+Anhui Hualing Automobile Co., Ltd.;2017;15;116;0;0;1,833333333;0,81405;0;0;0;12;15
+Anhui Hualing Automobile Co., Ltd.;2018;15;128;0,15;0,444444444;0,55;0,847107;2;1;1;40;60
+Anhui Hualing Automobile Co., Ltd.;2019;15;168;0;0;0,507936508;0,871094;0;0;0;63;35
+Anhui Huaxin Electric Technology Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Anhui Huaxin Electric Technology Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Anhui Huaxin Electric Technology Co., Ltd.;2012;15;0;0;0;0;0;0;0;0;0;0
+Anhui Huaxin Electric Technology Co., Ltd.;2013;15;0;0,125;0;6;0,894097;0;0;0;8;25
+Anhui Huaxin Electric Technology Co., Ltd.;2014;15;8;0,090909091;0;5,363636364;0,864694;0;0;0;11;13
+Anhui Huaxin Electric Technology Co., Ltd.;2015;15;19;0;0;5;0,8024;0;0;0;10;42
+Anhui Huaxin Electric Technology Co., Ltd.;2016;15;29;0;0;9,6;0,867187;1;0;1;5;25
+Anhui Huaxin Electric Technology Co., Ltd.;2017;15;34;0;0;4;0,75;0;0;0;1;0
+Anhui Huaxin Electric Technology Co., Ltd.;2018;15;35;0;0;10;0,86;0;0;0;1;1
+Anhui Huaxin Electric Technology Co., Ltd.;2019;15;36;0;0;12;0,486111;0;0;0;1;1
+Anhui Jianghuai Special Vehicle Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Anhui Jianghuai Special Vehicle Co., Ltd.;2011;21;0;0;0;0;0;0;0;0;0;0
+Anhui Jianghuai Special Vehicle Co., Ltd.;2012;21;0;0;0;0;0;0;0;0;0;0
+Anhui Jianghuai Special Vehicle Co., Ltd.;2013;21;0;0;0;7;0,438776;0;0;0;2;4
+Anhui Jianghuai Special Vehicle Co., Ltd.;2014;21;2;0;0;7,4;0,850256;0;0;0;5;16
+Anhui Jianghuai Special Vehicle Co., Ltd.;2015;21;7;0;0;5;0,684444;0;0;0;3;4
+Anhui Jianghuai Special Vehicle Co., Ltd.;2016;21;10;0;0;7;0,905718;1;0;1;11;8
+Anhui Jianghuai Special Vehicle Co., Ltd.;2017;21;21;0;0;0;0;0;0;0;7;2
+Anhui Jianghuai Special Vehicle Co., Ltd.;2018;21;28;0;0;0;0,617284;0;0;0;0;0
+Anhui Jianghuai Special Vehicle Co., Ltd.;2019;21;28;0;0;0;0;0;0;0;9;11
+Anhui Leopaard Automobile Co., Ltd.;2010;17;0;0;0;0;0;0;0;0;0;0
+Anhui Leopaard Automobile Co., Ltd.;2011;17;0;0;0;0;0;0;0;0;0;0
+Anhui Leopaard Automobile Co., Ltd.;2012;17;0;0;0;0;0;0;0;0;0;0
+Anhui Leopaard Automobile Co., Ltd.;2013;17;0;0,5;0;5;0,84;1;0;1;2;11
+Anhui Leopaard Automobile Co., Ltd.;2014;17;2;0;0;6;0,611111;1;0;1;1;10
+Anhui Leopaard Automobile Co., Ltd.;2015;17;3;0;0;0;0;0;0;0;0;0
+Anhui Leopaard Automobile Co., Ltd.;2016;17;3;0,333333333;0;3,666666667;0,578512;1;0;1;3;7
+Anhui Leopaard Automobile Co., Ltd.;2017;17;6;0;0;0;0;0;0;0;0;0
+Anhui Leopaard Automobile Co., Ltd.;2018;17;6;0,041666667;0;5,125;0,455417;3;0;1;24;56
+Anhui Leopaard Automobile Co., Ltd.;2019;17;30;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2015;9;0;0;0;7;0,44898;0;0;0;1;6
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2016;9;1;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2017;9;1;0;0;0;0;0;0;0;0;0
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2018;9;1;0,5;0;6;0,583333;0;0;0;2;8
+Anhui Xinsheng Automobile Manufacturing Co., Ltd.;2019;9;3;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2010;17;0;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2011;17;0;0;0;0;0;0;1;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2012;17;0;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2013;17;0;0;0;5,5;0,826446;0;1;0;2;4
+Anyuan Bus Manufacturing Co., Ltd.;2014;17;2;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2015;17;2;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2016;17;2;0;0;0;0;0;0;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2017;17;2;0;0;0;0;0;1;0;0;0
+Anyuan Bus Manufacturing Co., Ltd.;2018;17;2;0;0;1;0,40625;0;1;0;8;12
+Anyuan Bus Manufacturing Co., Ltd.;2019;17;10;0;0;0;0;0;0;0;0;0
+Anshan Senyuan Road & Bridge Co., Ltd.;2010;18;0;0;0;7;0,489796;0;0;0;3;26
+Anshan Senyuan Road & Bridge Co., Ltd.;2011;18;3;0;0;7,75;0,420395;0;0;0;4;33
+Anshan Senyuan Road & Bridge Co., Ltd.;2012;18;7;0;0;7,4;0,53908;0;0;0;5;14
+Anshan Senyuan Road & Bridge Co., Ltd.;2013;18;12;0;0;4,5;0,716049;0;1;0;2;13
+Anshan Senyuan Road & Bridge Co., Ltd.;2014;18;14;0,333333333;0;5,333333333;0,328125;0;1;0;3;2
+Anshan Senyuan Road & Bridge Co., Ltd.;2015;18;17;0;0;5,666666667;0,782007;0;1;0;6;17
+Anshan Senyuan Road & Bridge Co., Ltd.;2016;18;23;0;0;7;0,44898;0;1;0;1;2
+Anshan Senyuan Road & Bridge Co., Ltd.;2017;18;24;0;0;2;0;0;1;0;3;3
+Anshan Senyuan Road & Bridge Co., Ltd.;2018;18;27;0;0;0,25;0;0;1;0;4;7
+Anshan Senyuan Road & Bridge Co., Ltd.;2019;18;31;0;0;0;0;0;1;0;4;4
+Baoding Changan Bus Manufacturing Co., Ltd.;2010;17;0;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2011;17;0;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2012;17;0;0;0;5;0,72;0;0;0;1;18
+Baoding Changan Bus Manufacturing Co., Ltd.;2013;17;1;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2014;17;1;0;0;7,5;0,124444;0;0;0;2;6
+Baoding Changan Bus Manufacturing Co., Ltd.;2015;17;3;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2016;17;3;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2017;17;3;0;0;0;0;0;0;0;0;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2018;17;3;0;0;3,5;0,408163;0;0;0;2;0
+Baoding Changan Bus Manufacturing Co., Ltd.;2019;17;5;0;0;8;0,846301;2;0;1;7;2
+Beiben Trucks Group Co., Ltd.;2010;17;0;0;0;5;0;0;1;0;1;14
+Beiben Trucks Group Co., Ltd.;2011;17;1;0;0;0;0;0;0;0;0;0
+Beiben Trucks Group Co., Ltd.;2012;17;1;0,2;0;5,2;0,514793;0;0;0;5;9
+Beiben Trucks Group Co., Ltd.;2013;17;6;1;0;5;0,56;0;0;0;1;30
+Beiben Trucks Group Co., Ltd.;2014;17;7;0;0;6;0,913194;0;0;0;8;14
+Beiben Trucks Group Co., Ltd.;2015;17;15;0;0;5,444444444;0,899625;0;1;0;9;26
+Beiben Trucks Group Co., Ltd.;2016;17;24;0,277777778;0,32;3,166666667;0,933826;0;0;0;18;27
+Beiben Trucks Group Co., Ltd.;2017;17;42;0;0;2,576923077;0,918245;0;0;0;26;9
+Beiben Trucks Group Co., Ltd.;2018;17;68;0;0;0,611111111;0,446281;0;0;0;18;7
+Beiben Trucks Group Co., Ltd.;2019;17;86;0;0;1,333333333;0;0;0;0;6;3
+Beijing Borgward Automobile Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2016;6;0;0;0;0;0;0;1;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2017;6;0;0;0;0;0;0;1;0;0;0
+Beijing Borgward Automobile Co., Ltd.;2018;6;0;0,095238095;0,375;6;0,957357;0;0;0;42;30
+Beijing Borgward Automobile Co., Ltd.;2019;6;42;0,066037736;0,244898;5,528301887;0,939038;0;0;0;106;30
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2010;24;0;0;0;0;0;0;0;0;0;0
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2011;24;0;0;0;0;0;0;0;0;0;0
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2012;24;0;0;0;0;0;0;0;0;0;0
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2013;24;0;0,166666667;0;5;0,835556;0;0;0;6;15
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2014;24;6;0;0;0;0;0;1;0;0;0
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2015;24;6;0;0;6,333333333;0,742382;0;0;0;3;5
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2016;24;9;0;0;7;0,571429;0;0;0;1;1
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2017;24;10;0,5;0;5,5;0,77686;0;1;0;2;1
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2018;24;12;0;0;5;0,32;0;0;0;1;0
+Beijing Northern Huade Neoplan Bus Co., Ltd.;2019;24;13;0,75;0,277777778;3,125;0,8128;0;0;0;8;12
+Beijing Foton Daimler Automobile Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Beijing Foton Daimler Automobile Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Beijing Foton Daimler Automobile Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Beijing Foton Daimler Automobile Co., Ltd.;2013;11;0;0;0;9;0,197531;0;0;0;1;0
+Beijing Foton Daimler Automobile Co., Ltd.;2014;11;1;0;0;6,636363636;0,916119;1;0;1;11;28
+Beijing Foton Daimler Automobile Co., Ltd.;2015;11;12;0,125;0;6,25;0,9272;0;0;0;8;11
+Beijing Foton Daimler Automobile Co., Ltd.;2016;11;20;0;0;5,666666667;0,892734;0;0;0;6;20
+Beijing Foton Daimler Automobile Co., Ltd.;2017;11;26;0,026315789;0;5,026315789;0,937474;0;0;0;38;40
+Beijing Foton Daimler Automobile Co., Ltd.;2018;11;64;0,035714286;0;6,892857143;0,943059;0;0;0;28;34
+Beijing Foton Daimler Automobile Co., Ltd.;2019;11;92;0,222222222;0,833333333;4,037037037;0,923155;0;0;0;27;29
+Beijing Hetian Automobile Modification Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2011;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2012;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2013;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2014;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2015;20;0;0;0;7;0,244898;0;0;0;1;1
+Beijing Hetian Automobile Modification Co., Ltd.;2016;20;1;0;0;13;0,615385;0;0;0;1;6
+Beijing Hetian Automobile Modification Co., Ltd.;2017;20;2;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2018;20;2;0;0;0;0;0;0;0;0;0
+Beijing Hetian Automobile Modification Co., Ltd.;2019;20;2;0;0;9,666666667;0,886445;0;0;0;6;12
+Beijing Hualin Special Vehicle Co., Ltd.;2010;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2011;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2012;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2013;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2014;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2015;29;0;0;0;0;0;0;0;0;0;0
+Beijing Hualin Special Vehicle Co., Ltd.;2016;29;0;0;0;5,5;0,7236;2;0;2;6;30
+Beijing Hualin Special Vehicle Co., Ltd.;2017;29;6;0;0;0,222222222;0;2;0;2;9;29
+Beijing Hualin Special Vehicle Co., Ltd.;2018;29;15;0;0;0;0;3;0;2;26;37
+Beijing Hualin Special Vehicle Co., Ltd.;2019;29;41;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2010;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2011;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2012;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2013;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2014;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2015;29;0;0;0;0;0;0;0;0;0;0
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2016;29;0;0;0;5,5;0,7236;2;1;5;6;30
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2017;29;6;0;0;0,222222222;0;2;0;5;9;29
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2018;29;15;0;0;0,606060606;0,86;4;0;6;33;56
+Beijing Environmental Sanitation Group Environmental Equipment Co., Ltd.;2019;29;48;0;0;3,666666667;0,793388;1;0;6;3;2
+Beijing Automobile Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Co., Ltd.;2011;12;0;0;0;3,5;0,612245;0;1;0;2;6
+Beijing Automobile Co., Ltd.;2012;12;2;0,125;0,666666667;4,916666667;0,923872;0;1;0;24;155
+Beijing Automobile Co., Ltd.;2013;12;26;0,126984127;0,21875;6,650793651;0,899072;0;1;0;63;249
+Beijing Automobile Co., Ltd.;2014;12;89;0,2;0,37037037;4,577777778;0,945565;0;1;0;45;289
+Beijing Automobile Co., Ltd.;2015;12;134;0,3;0,561728395;6,033333333;0,949864;0;0;0;60;342
+Beijing Automobile Co., Ltd.;2016;12;194;0,161764706;0,681818182;5,558823529;0,962885977;0;1;0;136;541
+Beijing Automobile Co., Ltd.;2017;12;330;0,114503817;0,346667;6;0,95763;0;0;0;131;249
+Beijing Automobile Co., Ltd.;2018;12;461;0,201342282;0,437777778;6,087248322;0,950585;0;1;0;149;288
+Beijing Automobile Co., Ltd.;2019;12;610;0,085526316;0,591715976;6,506578947;0,964308;0;1;0;152;207
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2010;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2011;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2012;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2013;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2014;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2015;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2016;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2017;5;0;0;0;0;0;0;0;0;0;0
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2018;5;0;12;0,694444444;6;0,27777778;0;0;0;1;8
+Beijing Automobile Group Off-Road Vehicle Co., Ltd.;2019;5;1;0,02189781;0,444444444;5,423357664;0,946854;0;0;0;137;102
+Beijing Tianlu Tong Technology Co., Ltd.;2010;27;1;0;0;0;0;0;0;0;0;0
+Beijing Tianlu Tong Technology Co., Ltd.;2011;27;1;0;0;5;0;0;0;0;1;9
+Beijing Tianlu Tong Technology Co., Ltd.;2012;27;2;0;0;8;0;0;0;0;1;0
+Beijing Tianlu Tong Technology Co., Ltd.;2013;27;3;0;0;0;0;0;0;0;0;0
+Beijing Tianlu Tong Technology Co., Ltd.;2014;27;3;0;0;8;0,21875;0;0;0;1;15
+Beijing Tianlu Tong Technology Co., Ltd.;2015;27;4;0;0;0;0;0;0;0;0;0
+Beijing Tianlu Tong Technology Co., Ltd.;2016;27;4;0;0;0;0;0;0;0;0;0
+Beijing Tianlu Tong Technology Co., Ltd.;2017;27;4;0;0;0;0;0;1;0;1;2
+Beijing Tianlu Tong Technology Co., Ltd.;2018;27;5;0;0;0;0;0;0;0;0;0
+Beijing Tianlu Tong Technology Co., Ltd.;2019;27;5;0;0;0;0;0;0;0;0;0
+Beijing Hyundai Motor Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hyundai Motor Co., Ltd.;2011;20;0;0;0;0;0;0;0;0;0;0
+Beijing Hyundai Motor Co., Ltd.;2012;20;0;0;0;0;0;0;1;0;0;0
+Beijing Hyundai Motor Co., Ltd.;2013;20;0;0;0;8;0,375;0;0;0;1;0
+Beijing Hyundai Motor Co., Ltd.;2014;20;1;0;0;4,875;0,781065;0;0;0;8;137
+Beijing Hyundai Motor Co., Ltd.;2015;20;9;0;0;4,333333333;0,769231;0;0;0;3;7
+Beijing Hyundai Motor Co., Ltd.;2016;20;12;0,090909091;0;5;0,789421;0;0;0;11;166
+Beijing Hyundai Motor Co., Ltd.;2017;20;23;0;0;2,083333333;0,8;0;0;0;12;12
+Beijing Hyundai Motor Co., Ltd.;2018;20;35;0,153846154;0,5;1,307692308;0,865052;0;0;0;13;23
+Beijing Hyundai Motor Co., Ltd.;2019;20;48;0,4;0,5;7;0,889796;0;0;0;5;5
+Beijing New Energy Automobile Co., Ltd.;2010;13;0;0,5;0,444444444;4,666666667;0,890306;0;0;0;6;42
+Beijing New Energy Automobile Co., Ltd.;2011;13;6;0;0;7,666666667;0,882798;0;1;0;6;85
+Beijing New Energy Automobile Co., Ltd.;2012;13;12;0,25;0;5,416666667;0,854911;0;1;0;12;228
+Beijing New Energy Automobile Co., Ltd.;2013;13;24;0,25;0;6;0,817708;0;0;0;8;98
+Beijing New Energy Automobile Co., Ltd.;2014;13;32;0,134831461;0,486111111;6,179775281;0,933441322;0;1;0;89;943
+Beijing New Energy Automobile Co., Ltd.;2015;13;121;0,074418605;0,6640625;5,790697674;0,949892;0;1;0;215;1549
+Beijing New Energy Automobile Co., Ltd.;2016;13;336;0;0,62244898;0;0,958034;0;1;0;0;2654
+Beijing New Energy Automobile Co., Ltd.;2017;13;336;0,12248996;0,570276807;5,546184739;0,94809;0;1;0;498;2844
+Beijing New Energy Automobile Co., Ltd.;2018;13;834;0,152034261;0,526483;6,201284797;0,948416419;0;1;0;467;1549
+Beijing New Energy Automobile Co., Ltd.;2019;13;1301;0,177018634;0,673437981;4,962732919;0,928150958;0;1;0;322;261
+BAIC (Changzhou) Automobile Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2011;16;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2012;17;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2013;18;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2014;19;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2015;20;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2016;21;0;0;0;0;0;0;0;0;0;0
+BAIC (Changzhou) Automobile Co., Ltd.;2017;22;0;0;0;11;0,809917;0;0;0;2;0
+BAIC (Changzhou) Automobile Co., Ltd.;2018;23;2;0;0;5,5;0,863177;0;0;0;6;15
+BAIC (Changzhou) Automobile Co., Ltd.;2019;24;8;0;0;4,5;0,4444445;0;0;0;2;3
+Beiqi Foton Motor Co., Ltd.;2010;26;63;0,161016949;0,731301939;4,322033898;0,968151;2;0;1;118;577
+Beiqi Foton Motor Co., Ltd.;2011;26;181;0,226244344;0,812;5,484162896;0,975897;1;1;6;221;1129
+Beiqi Foton Motor Co., Ltd.;2012;26;402;0,159624413;0,692042;5,610328638;0,977534707;3;1;6;213;1094
+Beiqi Foton Motor Co., Ltd.;2013;26;615;0,217391304;0,50962963;6,256038647;0,972291881;3;0;6;207;713
+Beiqi Foton Motor Co., Ltd.;2014;26;822;0,137809187;0,527285;6,038869258;0,972073294;2;1;6;283;1241
+Beiqi Foton Motor Co., Ltd.;2015;26;1105;0,114942529;0,27;6,132183908;0,975795111;0;0;0;174;547
+Beiqi Foton Motor Co., Ltd.;2016;26;1279;0,092857143;0,556213;6,9;0,978606;2;1;6;140;506
+Beiqi Foton Motor Co., Ltd.;2017;26;1419;0,04375;0,693878;5,48125;0,968979;1;1;6;160;309
+Beiqi Foton Motor Co., Ltd.;2018;26;1579;0,096774194;0,631944444;6,717741935;0,972547;0;1;0;248;447
+Beiqi Foton Motor Co., Ltd.;2019;26;1827;0,107344633;0,515235457;6,81920904;0,970017;0;1;0;177;114
+BAIC BluePark??? Automobile Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2015;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2016;9;0;0;0;0;0;0;0;0;0;0
+BAIC BluePark??? Automobile Co., Ltd.;2017;9;0;0,4;0;6;0,864444;0;0;0;5;11
+BAIC BluePark??? Automobile Co., Ltd.;2018;9;5;0;0;6;0,277778;1;0;2;1;1
+BAIC BluePark??? Automobile Co., Ltd.;2019;9;6;0;0;0;0;0;0;0;0;0
+BAIC Yinxiang Automobile Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+BAIC Yinxiang Automobile Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+BAIC Yinxiang Automobile Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+BAIC Yinxiang Automobile Co., Ltd.;2013;11;0;0;0;5;0,83;0;0;0;4;50
+BAIC Yinxiang Automobile Co., Ltd.;2014;11;4;0,19047619;0,625;6,285714286;0,905992;0;0;0;21;47
+BAIC Yinxiang Automobile Co., Ltd.;2015;11;25;0,125;0,375;6,09375;0,804997;0;0;0;32;62
+BAIC Yinxiang Automobile Co., Ltd.;2016;11;57;0;0;3,736842105;0,805793;0;1;0;19;17
+BAIC Yinxiang Automobile Co., Ltd.;2017;11;76;0;0;0;0;0;0;0;2;6
+BAIC Yinxiang Automobile Co., Ltd.;2018;11;78;0;0;0;0;0;0;0;0;0
+BAIC Yinxiang Automobile Co., Ltd.;2019;11;78;0;0;0;0;0;0;0;0;0
+BYD Auto Industry Co., Ltd.;2010;16;0;0;0;0;0;0;0;0;0;0
+BYD Auto Industry Co., Ltd.;2011;16;0;0;0;0;0;0;0;0;0;0
+BYD Auto Industry Co., Ltd.;2012;16;0;0;0;4,75;0,891967;0;0;0;4;40
+BYD Auto Industry Co., Ltd.;2013;16;4;0;0;5;0;0;0;0;1;2
+BYD Auto Industry Co., Ltd.;2014;16;5;0;0;5,666666667;0,401384;0;1;0;3;2
+BYD Auto Industry Co., Ltd.;2015;16;8;0;0;0;0;0;1;0;0;0
+BYD Auto Industry Co., Ltd.;2016;16;8;0;0;4;0;0;1;0;1;0
+BYD Auto Industry Co., Ltd.;2017;16;9;0;0;6,666666667;0,921111;0;1;0;9;42
+BYD Auto Industry Co., Ltd.;2018;16;18;0;0;6,75;0,903292;0;1;0;8;15
+BYD Auto Industry Co., Ltd.;2019;16;26;0,111111111;0,5;6,111111111;0,932397;0;1;0;18;4
+Changde CRRC New Energy Vehicle Co., Ltd.;2010;18;1;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2011;18;1;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2012;18;1;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2013;18;1;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2014;18;1;0;0;5;0;0;0;0;1;4
+Changde CRRC New Energy Vehicle Co., Ltd.;2015;18;2;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2016;18;2;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2017;18;2;0;0;0;0;0;0;0;0;0
+Changde CRRC New Energy Vehicle Co., Ltd.;2018;18;2;0;0;6,333333333;0,720222;0;0;0;3;4
+Changde CRRC New Energy Vehicle Co., Ltd.;2019;18;5;0;0;0;0;0;0;0;0;0
+Changshu Huadong Automobile Co., Ltd.;2010;42;11;0;0;3;0;0;0;0;3;2
+Changshu Huadong Automobile Co., Ltd.;2011;42;14;0;0;8;0,673611;0;0;0;3;1
+Changshu Huadong Automobile Co., Ltd.;2012;42;17;0;0;5,714285714;0,62125;0;0;0;7;27
+Changshu Huadong Automobile Co., Ltd.;2013;42;24;0;0;4;0,375;0;0;0;1;2
+Changshu Huadong Automobile Co., Ltd.;2014;42;25;0;0;7,5;0,672222;0;0;0;8;6
+Changshu Huadong Automobile Co., Ltd.;2015;42;33;0;0;3,375;0,631001;0;0;0;8;8
+Changshu Huadong Automobile Co., Ltd.;2016;42;41;0;0;7,2;0,709877;0;0;0;5;5
+Changshu Huadong Automobile Co., Ltd.;2017;42;46;0;0;3,375;0,77915;0;0;0;8;1
+Changshu Huadong Automobile Co., Ltd.;2018;42;54;0;0;1,5;0,740740741;1;0;1;6;3
+Changshu Huadong Automobile Co., Ltd.;2019;42;60;0;0;3,076923077;0,8725;1;0;1;13;7
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2010;19;0;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2011;19;0;0;0;10;0,18;0;0;0;1;5
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2012;19;1;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2013;19;1;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2014;19;1;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2015;19;1;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2016;19;1;0;0;6;0,6111111;0;0;0;1;8
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2017;19;2;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2018;19;2;0;0;0;0;0;0;0;0;0
+Chengdao Chuangqi Automobile Manufacturing Co., Ltd.;2019;19;2;0;0;0;0;0;0;0;2;4
+Chengdu Dayun Automobile Group Co., Ltd.;2010;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2011;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2012;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2013;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2014;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2015;30;0;0;0;0;0;0;0;0;0;0
+Chengdu Dayun Automobile Group Co., Ltd.;2016;30;0;0;0;7;0,752834;0;0;0;3;1
+Chengdu Dayun Automobile Group Co., Ltd.;2017;30;3;0;0;0,936170213;0,850207;0;0;0;47;27
+Chengdu Dayun Automobile Group Co., Ltd.;2018;30;50;0;0;0;0;0;0;0;25;15
+Chengdu Dayun Automobile Group Co., Ltd.;2019;30;75;0,166666667;0;1,5;0,864198;0;0;0;12;9
+Chengdu Plateau Automobile Industry Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2012;15;0;0;0;0;0;0;0;0;0;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2013;15;0;1;0,5;6;0,402778;1;0;6;2;6
+Chengdu Plateau Automobile Industry Co., Ltd.;2014;15;2;0;0;5;0,8;1;0;6;1;1
+Chengdu Plateau Automobile Industry Co., Ltd.;2015;15;3;0;0;0;0;0;0;0;0;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2016;15;3;0;0;10,5;0,78458;1;0;6;2;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2017;15;5;0;0;0;0;0;0;0;0;0
+Chengdu Plateau Automobile Industry Co., Ltd.;2018;15;5;0,333333333;0;7,333333333;0,830579;1;0;6;3;5
+Chengdu Plateau Automobile Industry Co., Ltd.;2019;15;8;0;0;0;0;0;0;0;0;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2010;23;0;0;0;0;0;0;0;0;0;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2011;23;0;0;0;0;0;0;0;0;0;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2012;23;0;0;0;0;0;0;0;0;0;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2013;23;0;0;0;0;0;0;0;0;0;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2014;23;0;0,25;0,5;5,75;0,889414;0;0;0;8;16
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2015;23;8;0;0;5,5;0,297521;0;0;0;2;0
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2016;23;10;0,083333333;0;4,833333333;0,904875;0;0;0;12;26
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2017;23;22;0;0;1,5;0,763889;0;0;0;8;6
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2018;23;30;0;0;0;0;0;0;0;2;4
+Chengdu Aerospace Wanxin Technology Co., Ltd.;2019;23;32;0;0;0,333333333;0;0;0;0;3;4
+Chengdu Bus Co., Ltd.;2010;42;0;0;0;0;0;0;0;0;0;0
+Chengdu Bus Co., Ltd.;2011;42;0;0;0;0;0;0;0;0;0;0
+Chengdu Bus Co., Ltd.;2012;42;0;0;0;0;0;0;0;0;0;0
+Chengdu Bus Co., Ltd.;2013;42;0;0,5;0;4,5;0,839506;0;0;0;2;5
+Chengdu Bus Co., Ltd.;2014;42;2;0;0;0;0;0;1;0;0;0
+Chengdu Bus Co., Ltd.;2015;42;2;0;0;6;0,652778;0;1;0;2;19
+Chengdu Bus Co., Ltd.;2016;42;4;0;0;0;0;0;0;0;0;0
+Chengdu Bus Co., Ltd.;2017;42;4;0;0;7,666666667;0,551985;0;1;0;3;5
+Chengdu Bus Co., Ltd.;2018;42;7;0;0;0;0;0;0;0;3;2
+Chengdu Bus Co., Ltd.;2019;42;10;0;0;0;0;0;0;0;1;1
+Dayun Automobile Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Dayun Automobile Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Dayun Automobile Co., Ltd.;2012;15;0;0,5;0;5,25;0,861678;0;0;0;4;2
+Dayun Automobile Co., Ltd.;2013;15;4;0;0;5,25;0,811791;0;0;0;4;10
+Dayun Automobile Co., Ltd.;2014;15;8;0;0;7;0,40816326;0;0;0;1;2
+Dayun Automobile Co., Ltd.;2015;15;9;0;0;7;0,40816326;0;0;0;1;0
+Dayun Automobile Co., Ltd.;2016;15;10;0;0;6;0,6666667;0;0;0;1;5
+Dayun Automobile Co., Ltd.;2017;15;11;0;0;4;0,5;0;0;0;2;3
+Dayun Automobile Co., Ltd.;2018;15;13;0;0;0;0;0;0;0;3;1
+Dayun Automobile Co., Ltd.;2019;15;16;0;0;0;0;0;1;0;2;0
+Dongfeng Liuzhou Motor Co., Ltd.;2010;41;2;0;0;0;0;0;0;0;0;0
+Dongfeng Liuzhou Motor Co., Ltd.;2011;41;2;0;0;0;0;0;0;0;0;0
+Dongfeng Liuzhou Motor Co., Ltd.;2012;41;2;0;0;7;0,7226;0;0;0;9;63
+Dongfeng Liuzhou Motor Co., Ltd.;2013;41;11;0,02173913;0;6,543478261;0,936391;1;0;1;46;103
+Dongfeng Liuzhou Motor Co., Ltd.;2014;41;57;0,043478261;0;6,869565217;0,912594;1;0;1;23;51
+Dongfeng Liuzhou Motor Co., Ltd.;2015;41;80;0,052631579;0;5,736842105;0,902785961;0;0;0;19;33
+Dongfeng Liuzhou Motor Co., Ltd.;2016;41;99;0,185185185;0,48;5,666666667;0,928721;0;0;0;27;101
+Dongfeng Liuzhou Motor Co., Ltd.;2017;41;126;0;0;5,458333333;0,943534759;0;0;0;24;57
+Dongfeng Liuzhou Motor Co., Ltd.;2018;41;150;0,037037037;0;6,555555556;0,955026;0;0;0;27;43
+Dongfeng Liuzhou Motor Co., Ltd.;2019;41;177;0,107526882;0,7;7,053763441;0,946521;1;0;1;93;115
+Dongfeng Automobile Co., Ltd.;2010;23;5;0;0;3;0,839506173;2;0;1;3;12
+Dongfeng Automobile Co., Ltd.;2011;23;8;0,321428571;0,617283951;5,107142857;0,954757;0;1;0;28;74
+Dongfeng Automobile Co., Ltd.;2012;23;36;0,049180328;0;2,442622951;0,938877;1;1;5;61;88
+Dongfeng Automobile Co., Ltd.;2013;23;97;0,222222222;0;5,111111111;0,922495;0;0;0;9;29
+Dongfeng Automobile Co., Ltd.;2014;23;106;0,4;0,5;4,6;0,850662;0;0;0;5;14
+Dongfeng Automobile Co., Ltd.;2015;23;111;0,9;0,617284;5,4;0,919067;0;0;0;10;53
+Dongfeng Automobile Co., Ltd.;2016;23;121;0,5;0;4,5;0,197531;0;0;0;2;23
+Dongfeng Automobile Co., Ltd.;2017;23;123;0;0;6;0,82666667;1;0;1;5;12
+Dongfeng Automobile Co., Ltd.;2018;23;128;0;0;3,25;0,698225;0;0;0;4;6
+Dongfeng Automobile Co., Ltd.;2019;23;132;0,071428571;0;0,428571429;0,2777778;0;1;0;14;13
+Dongfeng Commercial Vehicle Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Dongfeng Commercial Vehicle Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Dongfeng Commercial Vehicle Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Dongfeng Commercial Vehicle Co., Ltd.;2013;9;0;0,047619048;0;7,476190476;0,930667;0;0;0;21;56
+Dongfeng Commercial Vehicle Co., Ltd.;2014;9;21;0,128571429;0,790123457;6,4;0,961027;1;0;1;70;330
+Dongfeng Commercial Vehicle Co., Ltd.;2015;9;91;0,147540984;0,790123457;6,213114754;0,966089;0;0;0;61;259
+Dongfeng Commercial Vehicle Co., Ltd.;2016;9;152;0,129411765;0,727272727;5,847058824;0,956783;0;0;0;85;262
+Dongfeng Commercial Vehicle Co., Ltd.;2017;9;237;0,006666667;0;1,693333333;0,94358;0;0;0;150;350
+Dongfeng Commercial Vehicle Co., Ltd.;2018;9;387;0,015873016;0,444444444;1,857142857;0,954619;0;0;0;189;332
+Dongfeng Commercial Vehicle Co., Ltd.;2019;9;576;0,127753304;0,442330559;4,898678414;0,970723;1;0;1;227;373
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2010;18;0;0;0;0;0;0;1;0;0;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2011;18;0;0;0;0;0;0;1;0;0;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2012;18;0;0;0;5,5;0,743801653;0;1;0;2;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2013;18;2;0;0;0;0;0;0;0;0;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2014;18;2;0;0;4;0,75;1;1;5;2;11
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2015;18;4;0;0;9,5;0,481994;1;1;5;2;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2016;18;6;0;0;6;0,666667;1;1;5;1;8
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2017;18;7;0,166666667;0;5,666666667;0,859862;1;0;5;6;18
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2018;18;13;0;0;0;0;0;0;0;0;0
+Dongfeng Yangtze River Automobile (Wuhan) Co., Ltd.;2019;18;13;0;0;0;0;0;0;0;1;3
+Dongguan Cnhgy Automobile Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2015;9;0;0;0;0;0;0;1;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2016;9;0;0;0;0;0;0;0;0;1;1
+Dongguan Cnhgy Automobile Co., Ltd.;2017;9;1;0,066666667;0;4,733333333;0,690736;0;0;0;15;53
+Dongguan Cnhgy Automobile Co., Ltd.;2018;9;16;0;0;0;0;0;0;0;0;0
+Dongguan Cnhgy Automobile Co., Ltd.;2019;9;16;0;0;0;0;0;0;0;1;1
+Fujian Haishan Machinery Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Fujian Haishan Machinery Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+Fujian Haishan Machinery Co., Ltd.;2012;12;0;0;0;0;0;0;0;0;0;0
+Fujian Haishan Machinery Co., Ltd.;2013;12;0;0;0;0;0;0;0;0;0;0
+Fujian Haishan Machinery Co., Ltd.;2014;12;0;0;0;5,666666667;0,754325;0;0;0;3;10
+Fujian Haishan Machinery Co., Ltd.;2015;12;3;0;0;8;0;0;0;0;1;14
+Fujian Haishan Machinery Co., Ltd.;2016;12;4;0;0;4,071428571;0,829794;0;0;0;14;43
+Fujian Haishan Machinery Co., Ltd.;2017;12;18;0;0;4;0,5625;0;0;0;2;11
+Fujian Haishan Machinery Co., Ltd.;2018;12;20;0;0;0;0;0;0;0;1;3
+Fujian Haishan Machinery Co., Ltd.;2019;12;21;0;0;0;0;0;0;0;3;0
+Fulongma Group Co., Ltd.;2010;15;0;0;0;4;0,75;0;0;0;1;0
+Fulongma Group Co., Ltd.;2011;15;1;0;0;4,75;0,808864;0;0;0;4;14
+Fulongma Group Co., Ltd.;2012;15;5;0;0;3,5;0,24489759;0;0;0;2;1
+Fulongma Group Co., Ltd.;2013;15;7;0;0;5;0,56;0;0;0;1;7
+Fulongma Group Co., Ltd.;2014;15;8;0;0;6,2;0,478668;0;1;0;5;13
+Fulongma Group Co., Ltd.;2015;15;13;0;0;5,666666667;0,517301;0;0;0;6;18
+Fulongma Group Co., Ltd.;2016;15;19;0;0;7,538461538;0,887755;0;1;0;13;52
+Fulongma Group Co., Ltd.;2017;15;32;0;0;3,148148148;0,758754;0;1;0;27;48
+Fulongma Group Co., Ltd.;2018;15;59;0,03125;0;4,46875;0,82361;0;1;0;32;50
+Fulongma Group Co., Ltd.;2019;15;91;0;0;5,03125;0,777207669;0;1;0;32;18
+Qoros Automotive Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Qoros Automotive Co., Ltd.;2011;15;0;0;0;8;0,75;0;0;0;4;44
+Qoros Automotive Co., Ltd.;2012;15;4;0;0;5,941176471;0,917165;0;0;0;17;95
+Qoros Automotive Co., Ltd.;2013;15;21;0;0;5,454545455;0,937901;0;0;0;33;227
+Qoros Automotive Co., Ltd.;2014;15;54;0,058823529;0,5;5,441176471;0,955442;0;0;0;34;169
+Qoros Automotive Co., Ltd.;2015;15;88;0,083333333;0,444444444;4,916666667;0,958664;0;0;0;36;165
+Qoros Automotive Co., Ltd.;2016;15;124;0;0;6;0,941551;0;0;0;24;107
+Qoros Automotive Co., Ltd.;2017;15;148;0;0;4,526315789;0,92523;0;0;0;38;108
+Qoros Automotive Co., Ltd.;2018;15;186;0,065789474;0,56;5,565789474;0,941278;0;0;0;76;49
+Qoros Automotive Co., Ltd.;2019;15;262;0,043103448;0;3,715517241;0,944892;0;0;0;116;9
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2010;36;0;0;0;0;0;0;0;0;0;0
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2011;36;0;0;0;7;0;0;0;0;1;4
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2012;36;1;0;0;7;0;0;0;0;1;5
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2013;36;2;0;0;0;0;0;0;0;0;0
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2014;36;2;0;0;0;0;0;0;0;0;0
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2015;36;2;0;0;0;0;0;0;0;0;0
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2016;36;2;0;0;2;0,6666667;1;0;1;3;3
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2017;36;5;0;0;4,75;0,786704;2;0;1;4;10
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2018;36;9;0;0;3,444444444;0,391259;1;0;1;9;13
+Guangdong Xinyuan Logistics Equipment Co., Ltd.;2019;36;18;0;0;0;0;0;0;0;3;3
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2010;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2011;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2012;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2013;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2014;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2015;7;0;0;0;0;0;0;0;0;0;0
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2016;7;0;0;0;6,714285714;0,832051;0;0;0;7;13
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2017;7;7;0;0;4,4;0,789256;0;0;0;5;13
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2018;7;12;0;0;0;0;0;0;0;4;5
+Guangdong Yiding New Energy Vehicle Co., Ltd.;2019;7;16;0;0;0;0;0;0;0;1;0
+GAC Honda Automobile Co., Ltd.;2010;24;7;0,142857143;0;4,142857143;0,863258;0;0;0;7;21
+GAC Honda Automobile Co., Ltd.;2011;24;14;0;0;5,5;0,881543;2;0;1;6;31
+GAC Honda Automobile Co., Ltd.;2012;24;20;0;0;6;0,6111111;0;0;0;1;0
+GAC Honda Automobile Co., Ltd.;2013;24;21;0;0;6;0,680556;0;0;0;2;8
+GAC Honda Automobile Co., Ltd.;2014;24;23;0;0;5,5;0,545455;0;0;0;2;5
+GAC Honda Automobile Co., Ltd.;2015;24;25;0,090909091;0;6,545454545;0,929012;0;0;0;11;26
+GAC Honda Automobile Co., Ltd.;2016;24;36;0;0;6;0,920556;0;0;0;10;17
+GAC Honda Automobile Co., Ltd.;2017;24;46;0;0;7,642857143;0,946808;0;0;0;14;25
+GAC Honda Automobile Co., Ltd.;2018;24;60;0,277777778;0,64;4,166666667;0,917689;0;0;0;18;27
+GAC Honda Automobile Co., Ltd.;2019;24;78;0;0;1,714285714;0,854167;0;0;0;14;32
+GAC Motor (Hangzhou) Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+GAC Motor (Hangzhou) Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+GAC Motor (Hangzhou) Co., Ltd.;2012;12;0;0;0;0;0;0;0;0;0;0
+GAC Motor (Hangzhou) Co., Ltd.;2013;12;0;0;0;5;0,8992;0;0;0;5;0
+GAC Motor (Hangzhou) Co., Ltd.;2014;12;5;0;0;4,666666667;0,785714;0;0;0;3;0
+GAC Motor (Hangzhou) Co., Ltd.;2015;12;8;0;0;6;0,871528;0;0;0;4;0
+GAC Motor (Hangzhou) Co., Ltd.;2016;12;12;0;0;0;0;0;0;0;0;0
+GAC Motor (Hangzhou) Co., Ltd.;2017;12;12;0;0;0;0;0;0;0;0;0
+GAC Motor (Hangzhou) Co., Ltd.;2018;12;12;0;0;7,333333333;0,826446;0;0;0;3;0
+GAC Motor (Hangzhou) Co., Ltd.;2019;12;15;0;0;3,333333333;0,78;0;0;0;3;0
+GAC Motor Co., Ltd.;2010;14;0;0;0;0;0;0;1;0;0;0
+GAC Motor Co., Ltd.;2011;14;0;0,166666667;0;3,833333333;0,907372;0;0;0;6;0
+GAC Motor Co., Ltd.;2012;14;6;0;0;5,666666667;0,775087;0;0;0;3;0
+GAC Motor Co., Ltd.;2013;14;9;0;0;9;0;0;0;0;1;10
+GAC Motor Co., Ltd.;2014;14;10;1;0;3;0;0;0;0;1;5
+GAC Motor Co., Ltd.;2015;14;11;0,333333333;0;6,666666667;0,855;0;0;0;3;16
+GAC Motor Co., Ltd.;2016;14;14;0,333333333;0;5,333333333;0,902344;0;0;0;6;24
+GAC Motor Co., Ltd.;2017;14;20;0;0;1;0,72;1;1;1;5;19
+GAC Motor Co., Ltd.;2018;14;25;0,416666667;0,32;3,666666667;0,941116;0;1;0;12;23
+GAC Motor Co., Ltd.;2019;14;37;0,055555556;0;2,944444444;0,913492;0;0;0;18;16
+GAC Fiat Chrysler Automobiles Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+GAC Fiat Chrysler Automobiles Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+GAC Fiat Chrysler Automobiles Co., Ltd.;2012;12;0;0;0;0;0;0;0;0;0;0
+GAC Fiat Chrysler Automobiles Co., Ltd.;2013;12;0;1;0;6;0,666667;0;0;0;1;1
+GAC Fiat Chrysler Automobiles Co., Ltd.;2014;12;1;0;0;7,5;0,613333;0;0;0;2;1
+GAC Fiat Chrysler Automobiles Co., Ltd.;2015;12;3;0;0;0;0;0;0;0;0;0
+GAC Fiat Chrysler Automobiles Co., Ltd.;2016;12;3;0;0;8;0,59375;0;0;0;1;13
+GAC Fiat Chrysler Automobiles Co., Ltd.;2017;12;4;0,25;0;0;0;0;0;0;4;16
+GAC Fiat Chrysler Automobiles Co., Ltd.;2018;12;8;0;0;0,833333333;0,8;0;0;0;6;5
+GAC Fiat Chrysler Automobiles Co., Ltd.;2019;12;14;0;0;2,333333333;0;0;0;0;3;1
+GAC Toyota Motor Co., Ltd.;2010;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2011;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2012;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2013;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2014;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2015;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2016;18;0;0;0;0;0;0;0;0;0;0
+GAC Toyota Motor Co., Ltd.;2017;18;0;0;0;4,333333333;0,878698;0;0;0;6;15
+GAC Toyota Motor Co., Ltd.;2018;18;6;0,090909091;0,444444444;5,96969697;0,955448;0;0;0;33;47
+GAC Toyota Motor Co., Ltd.;2019;18;39;0,0625;0;3;0,899089;0;1;0;32;35
+GAC Mitsubishi Motors Co., Ltd.;2010;10;0;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2011;10;0;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2012;10;0;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2013;10;0;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2014;10;0;0;0;9;0,641975309;0;0;0;1;3
+GAC Mitsubishi Motors Co., Ltd.;2015;10;1;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2016;10;1;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2017;10;1;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2018;10;1;0;0;0;0;0;0;0;0;0
+GAC Mitsubishi Motors Co., Ltd.;2019;10;1;0;0;2;0,40625;0;0;0;4;7
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2010;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2011;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2012;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2013;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2014;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2015;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2016;8;0;0;0;0;0;0;1;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2017;8;0;0;0;0;0;0;0;0;0;0
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2018;8;0;0;0;5,666666667;0,67128;0;0;0;3;5
+Guangxi Shenlong Automobile Manufacturing Co., Ltd.;2019;8;3;0;0;0;0;0;0;0;0;0
+Guangxi Yuchai Special Vehicle Co., Ltd.;2010;17;10;0;0;7;0,602041;0;0;0;4;18
+Guangxi Yuchai Special Vehicle Co., Ltd.;2011;17;14;1;0;8;0;0;0;0;1;2
+Guangxi Yuchai Special Vehicle Co., Ltd.;2012;17;15;0,142857143;0;7,571428571;0,769669;0;0;0;7;16
+Guangxi Yuchai Special Vehicle Co., Ltd.;2013;17;22;0;0;6,823529412;0,702735;0;0;0;17;45
+Guangxi Yuchai Special Vehicle Co., Ltd.;2014;17;39;0;0;6,727272727;0,540541;0;0;0;22;60
+Guangxi Yuchai Special Vehicle Co., Ltd.;2015;17;61;0;0;7,285714286;0,475971;0;0;0;7;3
+Guangxi Yuchai Special Vehicle Co., Ltd.;2016;17;68;0;0;4,857142857;0,475779;0;0;0;7;8
+Guangxi Yuchai Special Vehicle Co., Ltd.;2017;17;75;0;0;2,333333333;0,408163265;0;0;0;3;7
+Guangxi Yuchai Special Vehicle Co., Ltd.;2018;17;78;0;0;0;0;0;0;0;9;2
+Guangxi Yuchai Special Vehicle Co., Ltd.;2019;17;87;0;0;0,4;0,5;0;0;0;5;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2010;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2011;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2012;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2013;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2014;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2015;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2016;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2017;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2018;5;0;0;0;0;0;0;0;0;0;0
+Guangzhou Suijing Bus Manufacturing Co., Ltd.;2019;5;0;0;0;11,5;0,877127;0;0;0;2;1
+Guiyang Putian Logistics Technology Co., Ltd.;2010;24;3;0;0;5;0,46;0;0;0;2;23
+Guiyang Putian Logistics Technology Co., Ltd.;2011;24;5;0;0;5,5;0,694214876;1;0;1;2;7
+Guiyang Putian Logistics Technology Co., Ltd.;2012;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2013;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2014;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2015;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2016;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2017;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2018;24;7;0;0;0;0;0;0;0;0;0
+Guiyang Putian Logistics Technology Co., Ltd.;2019;24;7;0;0;0;0;0;0;0;0;0
+Guizhou Aerospace Special Vehicle Co., Ltd.;2010;23;0;0;0;3;0,4444444;0;0;0;2;0
+Guizhou Aerospace Special Vehicle Co., Ltd.;2011;23;2;0,333333333;0;6,111111111;0,901818;0;0;0;9;15
+Guizhou Aerospace Special Vehicle Co., Ltd.;2012;23;11;0;0;7,666666667;0,906427;0;0;0;6;22
+Guizhou Aerospace Special Vehicle Co., Ltd.;2013;23;17;0,166666667;0;7,166666667;0,912926;0;0;0;6;6
+Guizhou Aerospace Special Vehicle Co., Ltd.;2014;23;23;0;0;5,333333333;0,835937;0;0;0;3;6
+Guizhou Aerospace Special Vehicle Co., Ltd.;2015;23;26;0,166666667;0;6,5;0,87574;0;0;0;6;3
+Guizhou Aerospace Special Vehicle Co., Ltd.;2016;23;32;0;0;4,6;0,8431;0;0;0;5;4
+Guizhou Aerospace Special Vehicle Co., Ltd.;2017;23;37;0;0;8,428571429;0,835392;0;0;0;7;11
+Guizhou Aerospace Special Vehicle Co., Ltd.;2018;23;44;0,090909091;0;8,181818182;0,950864;0;0;0;11;9
+Guizhou Aerospace Special Vehicle Co., Ltd.;2019;23;55;0,076923077;0;6,384615385;0,935695;0;0;0;13;5
+Guizhou Wanren Automobile Group Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2016;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2017;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2018;6;0;0;0;0;0;0;0;0;0;0
+Guizhou Wanren Automobile Group Co., Ltd.;2019;6;0;0;0;8;0,5;0;0;0;1;0
+Guotang Automobile Co., Ltd.;2010;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2011;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2012;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2013;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2014;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2015;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2016;4;0;0;0;0;0;0;1;0;0;0
+Guotang Automobile Co., Ltd.;2017;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2018;4;0;0;0;0;0;0;0;0;0;0
+Guotang Automobile Co., Ltd.;2019;4;0;0,021276596;0;3,765957447;0,945386;0;1;0;47;80
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2012;15;0;0;0;0;0;0;0;0;1;1
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2013;15;1;0;0;0;0;0;0;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2014;15;1;0;0;10;0,72;0;0;0;1;2
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2015;15;2;0;0;0;0;0;1;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2016;15;2;0;0;0;0;0;1;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2017;15;2;0;0;18;0,5;0;0;0;1;7
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2018;15;3;0;0;0;0;0;0;0;0;0
+Harbin Wanke Special Vehicle Equipment Co., Ltd.;2019;15;3;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2012;15;0;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2013;15;0;0;0;5,5;0,809917;2;1;3;2;8
+Haima Automobile Co., Ltd.;2014;15;2;0;0;9;0,617284;1;0;3;1;0
+Haima Automobile Co., Ltd.;2015;15;3;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2016;15;3;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2017;15;3;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2018;15;3;0;0;0;0;0;0;0;0;0
+Haima Automobile Co., Ltd.;2019;15;3;0;0;0;0;0;1;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2010;42;0;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2011;42;0;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2012;42;0;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2013;42;0;0;0;5;0,64;2;0;2;1;3
+Haima New Energy Vehicle Co., Ltd.;2014;42;1;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2015;42;1;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2016;42;1;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2017;42;1;0;0;0;0;0;0;0;0;0
+Haima New Energy Vehicle Co., Ltd.;2018;42;1;0,2;0;4,4;0,764463;1;0;2;5;3
+Haima New Energy Vehicle Co., Ltd.;2019;42;6;0,3;0;4,8;0,894965;1;0;2;10;25
+Hainan Haima Automobile Co., Ltd.;2010;18;0;0;0;6;0,6666667;0;0;0;1;13
+Hainan Haima Automobile Co., Ltd.;2011;18;1;0;0;0;0;0;0;0;0;0
+Hainan Haima Automobile Co., Ltd.;2012;18;1;0;0;4,5;0,345679012;0;0;0;2;1
+Hainan Haima Automobile Co., Ltd.;2013;18;3;0,111111111;0;5,444444444;0,855477;0;0;0;9;30
+Hainan Haima Automobile Co., Ltd.;2014;18;12;0;0;7;0,785714;0;0;0;2;18
+Hainan Haima Automobile Co., Ltd.;2015;18;14;0;0;10,5;0,789116;0;0;0;2;9
+Hainan Haima Automobile Co., Ltd.;2016;18;16;0;0;0;0;0;0;0;0;0
+Hainan Haima Automobile Co., Ltd.;2017;18;16;0,333333333;0;7,666666667;0,880907;0;0;0;3;2
+Hainan Haima Automobile Co., Ltd.;2018;18;19;0;0;7;0,612244898;0;0;0;1;6
+Hainan Haima Automobile Co., Ltd.;2019;18;20;0;0;0;0;0;0;0;0;0
+Hyva (China) Co., Ltd.;2010;19;0;0;0;4,333333333;0,627219;0;0;0;3;29
+Hyva (China) Co., Ltd.;2011;19;3;0;0;5,333333333;0,507812;0;0;0;3;9
+Hyva (China) Co., Ltd.;2012;19;6;0;0;0;0;0;0;0;0;0
+Hyva (China) Co., Ltd.;2013;19;6;0;0;8;0,21875;0;0;0;1;6
+Hyva (China) Co., Ltd.;2014;19;7;0;0;5,666666667;0,444637;0;0;0;6;55
+Hyva (China) Co., Ltd.;2015;19;13;0;0;1,636363636;0,7777778;0;0;0;11;23
+Hyva (China) Co., Ltd.;2016;19;24;0;0;5;0,8;0;0;0;1;0
+Hyva (China) Co., Ltd.;2017;19;25;0;0;6;0,5;0;0;0;1;5
+Hyva (China) Co., Ltd.;2018;19;26;0;0;0;0;0;0;0;0;0
+Hyva (China) Co., Ltd.;2019;19;26;0;0;1;0,375;0;0;0;4;1
+Hanteng Automobile Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2015;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2016;9;0;0;0;0;0;0;0;0;0;0
+Hanteng Automobile Co., Ltd.;2017;9;0;0;0;0;0;0;1;0;1;2
+Hanteng Automobile Co., Ltd.;2018;9;1;0,043478261;0;5,913043478;0,929282;0;0;0;23;73
+Hanteng Automobile Co., Ltd.;2019;9;24;0,069444444;0,55;2,791666667;0,944886884;0;0;0;288;257
+Hangzhou Changjiang Automobile Co., Ltd.;2010;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2011;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2012;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2013;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2014;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2015;26;0;0;0;0;0;0;1;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2016;26;0;0;0;0;0;0;0;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2017;26;0;0,333333333;0,5;2,5;0,72;0;1;0;6;11
+Hangzhou Changjiang Automobile Co., Ltd.;2018;26;6;0;0;0;0;0;1;0;0;0
+Hangzhou Changjiang Automobile Co., Ltd.;2019;26;6;0;0;0;0;0;1;0;0;0
+Aerospace CHEN Guang Co., Ltd.;2010;23;3;0;0;5,714285714;0,84625;0;1;0;7;39
+Aerospace CHEN Guang Co., Ltd.;2011;23;10;0;0;6,166666667;0,88531775;0;1;0;6;9
+Aerospace CHEN Guang Co., Ltd.;2012;23;16;0,142857143;0;6,285714286;0,730372;0;0;0;7;26
+Aerospace CHEN Guang Co., Ltd.;2013;23;23;0;0;8,25;0,701561;0;1;0;4;10
+Aerospace CHEN Guang Co., Ltd.;2014;23;27;0;0;7,5;0,3466667;1;0;1;6;29
+Aerospace CHEN Guang Co., Ltd.;2015;23;33;0,409090909;0,814814815;6,681818182;0,885649;4;0;1;22;56
+Aerospace CHEN Guang Co., Ltd.;2016;23;55;0,333333333;0,448979592;6,238095238;0,950294;4;0;1;21;56
+Aerospace CHEN Guang Co., Ltd.;2017;23;76;0;0;4;0,858025;3;0;1;9;26
+Aerospace CHEN Guang Co., Ltd.;2018;23;85;0;0;2;0,894464;1;0;3;17;20
+Aerospace CHEN Guang Co., Ltd.;2019;23;102;0;0;1,071428571;0,782222;3;1;1;14;9
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2013;11;0;0;0;4;0,5625;1;0;2;2;9
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2014;11;2;0;0;5,5;0,72727273;1;0;2;2;12
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2015;11;4;0;0;5;0,32;0;0;0;1;2
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2016;11;5;0;0;7;0,806122;0;0;0;2;9
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2017;11;7;0;0;1;0;0;0;0;2;0
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2018;11;9;0,111111111;0;6,111111111;0,918347;0;0;0;9;11
+Aerospace New Long March Electric Vehicle Technology Co., Ltd.;2019;11;18;0;0;0;0;0;0;0;0;0
+Hejia New Energy Vehicle Co., Ltd.;2010;14;0;0;0;6;0;0;0;0;1;6
+Hejia New Energy Vehicle Co., Ltd.;2011;14;1;0;0;0;0;0;1;0;0;0
+Hejia New Energy Vehicle Co., Ltd.;2012;14;1;0;0;0;0;0;1;0;0;0
+Hejia New Energy Vehicle Co., Ltd.;2013;14;1;0;0;0;0;0;1;0;0;0
+Hejia New Energy Vehicle Co., Ltd.;2014;14;1;0,333333333;0;5,666666667;0,788927;0;1;0;3;10
+Hejia New Energy Vehicle Co., Ltd.;2015;14;4;0;0;8,333333333;0,7616;1;1;1;3;13
+Hejia New Energy Vehicle Co., Ltd.;2016;14;7;0;0;6,5;0,857331;1;0;1;6;23
+Hejia New Energy Vehicle Co., Ltd.;2017;14;13;0;0;0;0;0;0;0;6;7
+Hejia New Energy Vehicle Co., Ltd.;2018;14;19;0;0;0,5;0,6666667;0;1;0;6;18
+Hejia New Energy Vehicle Co., Ltd.;2019;14;25;0;0;12;0;0;0;0;1;4
+Hozon New Energy Automobile Co., Ltd.;2010;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2011;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2012;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2013;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2014;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2015;8;0;0;0;0;0;0;0;0;0;0
+Hozon New Energy Automobile Co., Ltd.;2016;8;0;0,0625;0;7,0625;0,952462996;0;0;0;16;151
+Hozon New Energy Automobile Co., Ltd.;2017;8;16;0;0;3,04;0,926939;0;1;0;25;135
+Hozon New Energy Automobile Co., Ltd.;2018;8;41;0,261904762;0,760330579;6,285714286;0,943497;0;0;0;42;86
+Hozon New Energy Automobile Co., Ltd.;2019;8;83;0,076433121;0,625;7,108280255;0,942739;0;1;0;157;244
+Hebei Anxu Special Vehicle Co., Ltd.;2010;14;0;0;0;0;0;0;0;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2011;14;0;0;0;0;0;0;0;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2012;14;0;0;0;7,833333333;0,784971;0;0;0;6;27
+Hebei Anxu Special Vehicle Co., Ltd.;2013;14;6;0;0;0;0;0;0;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2014;14;6;0;0;6;0,5;0;0;0;1;0
+Hebei Anxu Special Vehicle Co., Ltd.;2015;14;7;0;0;0;0;0;0;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2016;14;7;0;0;0;0;0;1;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2017;14;7;0;0;0;0;0;0;0;0;0
+Hebei Anxu Special Vehicle Co., Ltd.;2018;14;7;0;0;0;0;0;0;0;1;0
+Hebei Anxu Special Vehicle Co., Ltd.;2019;14;8;0;0;0;0;0;0;0;3;2
+Hebei Changan Automobile Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2011;20;0;0;0;7;0,693877551;0;0;0;1;0
+Hebei Changan Automobile Co., Ltd.;2012;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2013;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2014;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2015;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2016;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2017;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2018;20;1;0;0;0;0;0;0;0;0;0
+Hebei Changan Automobile Co., Ltd.;2019;20;1;0;0;0;0;0;0;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2010;31;0;0;0;0;0;0;0;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2011;31;0;2;0;6;0,66666667;0;0;0;1;2
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2012;31;1;0;0;0;0;0;0;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2013;31;1;0;0;0;0;0;0;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2014;31;1;0;0;0;0;0;1;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2015;31;1;0;0;0;0;0;1;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2016;31;1;0;0;0;0;0;0;0;0;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2017;31;1;0;0;0;0;0;1;0;1;1
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2018;31;2;0;0;15;0;0;0;0;1;0
+Hebei Zhongxing Automobile Manufacturing Co., Ltd.;2019;31;3;0;0;0;0;0;1;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2010;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2011;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2012;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2013;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2014;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2015;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2016;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2017;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2018;5;0;0;0;0;0;0;0;0;0;0
+Henan Deli New Energy Vehicle Co., Ltd.;2019;5;0;0;0;5;0,826666667;0;0;0;3;5
+Henan Senyuan Heavy Industry Co., Ltd.;2010;16;0;0;0;0;0;0;0;0;0;0
+Henan Senyuan Heavy Industry Co., Ltd.;2011;16;0;0;0;0;0;0;0;0;0;0
+Henan Senyuan Heavy Industry Co., Ltd.;2012;16;0;0;0;0;0;0;0;0;0;0
+Henan Senyuan Heavy Industry Co., Ltd.;2013;16;0;0,5;0,5;5;0,91;0;0;0;4;0
+Henan Senyuan Heavy Industry Co., Ltd.;2014;16;4;0;0;7;0,755102;0;0;0;2;0
+Henan Senyuan Heavy Industry Co., Ltd.;2015;16;6;0;0;6;0,819444;0;1;0;4;17
+Henan Senyuan Heavy Industry Co., Ltd.;2016;16;10;0;0;4,782608696;0,917025;1;0;1;23;107
+Henan Senyuan Heavy Industry Co., Ltd.;2017;16;33;0,032258065;0,666666667;2,903225806;0,945487;0;0;0;93;111
+Henan Senyuan Heavy Industry Co., Ltd.;2018;16;126;0,035714286;0,666666667;2,75;0,950994172;1;0;5;84;72
+Henan Senyuan Heavy Industry Co., Ltd.;2019;16;210;0,013157895;0;1,815789474;0,950851;3;1;1;76;18
+Henan Suda Electric Vehicle Technology Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Henan Suda Electric Vehicle Technology Co., Ltd.;2011;12;0;0;0;8;0,71875;0;0;0;1;4
+Henan Suda Electric Vehicle Technology Co., Ltd.;2012;12;1;0;0;7,2;0,782407407;0;1;0;5;10
+Henan Suda Electric Vehicle Technology Co., Ltd.;2013;12;6;0;0;5,75;0,759924;0;0;0;4;5
+Henan Suda Electric Vehicle Technology Co., Ltd.;2014;12;10;0;0;5,5;0,832071;0;0;0;24;74
+Henan Suda Electric Vehicle Technology Co., Ltd.;2015;12;34;0,25;0;6,5;0,763314;0;1;0;4;20
+Henan Suda Electric Vehicle Technology Co., Ltd.;2016;12;38;0;0;0;0;0;0;0;0;0
+Henan Suda Electric Vehicle Technology Co., Ltd.;2017;12;38;0;0;0;0;0;0;0;0;0
+Henan Suda Electric Vehicle Technology Co., Ltd.;2018;12;38;0;0;5,142857143;0,820988;0;0;0;7;27
+Henan Suda Electric Vehicle Technology Co., Ltd.;2019;12;45;0;0;1,7;0,747405;1;0;1;10;29
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2010;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2011;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2012;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2013;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2014;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2015;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2016;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2017;7;0;0;0;0;0;0;0;0;0;0
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2018;7;0;0;0;1,428571429;0,82;0;0;0;7;21
+Evergrande New Energy Vehicle (Tianjin) Co., Ltd.;2019;7;7;0,166666667;0;3,5;0,767574;0;0;0;12;16
+Hengyang Zhidian Bus Co., Ltd.;2010;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2011;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2012;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2013;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2014;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2015;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2016;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2017;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2018;26;0;0;0;0;0;0;0;0;0;0
+Hengyang Zhidian Bus Co., Ltd.;2019;26;0;0;0;1,428571429;0,48;0;0;0;7;5
+Hubei Foton Special Vehicle Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2011;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2012;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2013;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2014;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2015;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2016;21;0;0;0;0;0;0;0;0;0;0
+Hubei Foton Special Vehicle Co., Ltd.;2017;21;0;0;0;6,75;0,532236;0;1;0;4;5
+Hubei Foton Special Vehicle Co., Ltd.;2018;21;4;0;0;0;0;0;0;0;1;0
+Hubei Foton Special Vehicle Co., Ltd.;2019;21;5;0;0;0;0;0;0;0;0;0
+Hubei Green Precision Technology Co., Ltd.;2010;17;1;1;0;5;0,72;0;0;0;1;0
+Hubei Green Precision Technology Co., Ltd.;2011;17;2;0;0;0;0;0;0;0;0;0
+Hubei Green Precision Technology Co., Ltd.;2012;17;2;0;0;8;0,53125;0;0;0;1;0
+Hubei Green Precision Technology Co., Ltd.;2013;17;3;0;0;6,5;0,639053;0;0;0;2;0
+Hubei Green Precision Technology Co., Ltd.;2014;17;5;0;0;0;0;0;0;0;0;0
+Hubei Green Precision Technology Co., Ltd.;2015;17;5;0;0;6;0,792517;3;0;1;7;18
+Hubei Green Precision Technology Co., Ltd.;2016;17;12;0;0;6,166666667;0,702702703;0;0;0;6;21
+Hubei Green Precision Technology Co., Ltd.;2017;17;18;0;0;5,5;0,595041322;0;0;0;2;7
+Hubei Green Precision Technology Co., Ltd.;2018;17;20;0;0;7,333333333;0,247934;0;0;0;3;3
+Hubei Green Precision Technology Co., Ltd.;2019;17;23;0;0;0;0;0;0;0;0;0
+Hubei Sanhuan Automobile Co., Ltd.;2010;24;0;0;0;0;0;0;0;0;0;0
+Hubei Sanhuan Automobile Co., Ltd.;2011;24;0;0;0;0;0;0;0;0;0;0
+Hubei Sanhuan Automobile Co., Ltd.;2012;24;0;0;0;0;0;0;0;0;0;0
+Hubei Sanhuan Automobile Co., Ltd.;2013;24;0;0;0;5,285714286;0,897005;1;0;1;7;16
+Hubei Sanhuan Automobile Co., Ltd.;2014;24;7;0;0;7;0,653061224;0;0;0;1;3
+Hubei Sanhuan Automobile Co., Ltd.;2015;24;8;0;0;3,111111111;0,844388;0;0;0;9;10
+Hubei Sanhuan Automobile Co., Ltd.;2016;24;17;0,083333333;0;2,916666667;0,883265;0;0;0;12;6
+Hubei Sanhuan Automobile Co., Ltd.;2017;24;29;0;0;0;0;0;0;0;3;7
+Hubei Sanhuan Automobile Co., Ltd.;2018;24;32;0;0;0;0;0;0;0;0;0
+Hubei Sanhuan Automobile Co., Ltd.;2019;24;32;0;0;0;0;0;0;0;2;2
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2010;17;7;0;0;3;0,444444445;0;0;0;1;9
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2011;17;8;0,333333333;0;5,222222222;0,893617;0;0;0;9;41
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2012;17;17;0,5;0;5,5;0,809917355;0;1;0;2;4
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2013;17;19;0,666666667;0,5;6,833333333;0,86972;0;0;0;6;17
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2014;17;25;0;0;6,2;0,801249;0;0;0;5;17
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2015;17;30;0,333333333;0,666666667;5,777777778;0,849112;0;0;0;9;29
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2016;17;39;0;0;0,981818182;0,902606;0;0;0;55;59
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2017;17;94;0,014925373;0;1,47761194;0,841955;0;0;0;67;32
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2018;17;161;0,076923077;0;2,153846154;0,919501;0;0;0;39;26
+Hubei Sanjiang Aerospace Wanshan Special Vehicle Co., Ltd.;2019;17;200;0,024390244;0;1,902439024;0,864234;1;0;2;41;8
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2010;17;0;0,5;0;4;0,65625;0;0;0;2;10
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2011;17;2;0;0;0;0;0;0;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2012;17;2;0;0;0;0;0;1;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2013;17;2;0;0;7,714285714;0,261317;0;0;0;7;12
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2014;17;9;0;0;0;0;0;1;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2015;17;9;0;0;0;0;0;0;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2016;17;9;0;0;0;0;0;0;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2017;17;9;0;0;0;0;0;0;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2018;17;9;0;0;0;0;0;0;0;0;0
+Hubei Century Zhongyuan Vehicles Co., Ltd.;2019;17;9;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2012;15;0;0;0;0;0;0;1;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2013;15;0;0;0;5;0,48;0;0;0;1;1
+Hubei Xinchufeng Automobile Co., Ltd.;2014;15;1;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2015;15;1;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2016;15;1;0;0;6,5;0,35503;0;0;0;2;1
+Hubei Xinchufeng Automobile Co., Ltd.;2017;15;3;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2018;15;3;0;0;0;0;0;0;0;0;0
+Hubei Xinchufeng Automobile Co., Ltd.;2019;15;3;0;0;0;0;0;0;0;1;0
+Hunan Henrun High-Tech Co., Ltd.;2010;16;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2011;16;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2012;16;0;0,2;0;7,4;0,834186;0;0;0;5;9
+Hunan Henrun High-Tech Co., Ltd.;2013;16;5;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2014;16;5;0;0;0;0;0;1;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2015;16;5;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2016;16;5;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2017;16;5;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2018;16;5;0;0;0;0;0;0;0;0;0
+Hunan Henrun High-Tech Co., Ltd.;2019;16;5;0;0;0;0;0;0;0;1;1
+Hunan Henrun Automobile Co., Ltd.;2010;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2011;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2012;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2013;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2014;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2015;8;0;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2016;8;0;0;0;5;0,32;0;0;0;1;0
+Hunan Henrun Automobile Co., Ltd.;2017;8;1;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2018;8;1;0;0;0;0;0;0;0;0;0
+Hunan Henrun Automobile Co., Ltd.;2019;8;1;0;0;2,833333333;0,643599;0;0;0;6;4
+Hunan Leopaard Automobile Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2011;21;0;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2012;21;0;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2013;21;0;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2014;21;0;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2015;21;0;0;0;6;0,77777778;0;0;0;1;0
+Hunan Leopaard Automobile Co., Ltd.;2016;21;1;0;0;0;0;0;0;0;0;0
+Hunan Leopaard Automobile Co., Ltd.;2017;21;1;0;0;0;0;0;1;0;1;2
+Hunan Leopaard Automobile Co., Ltd.;2018;21;2;0;0;2;0;0;0;0;1;0
+Hunan Leopaard Automobile Co., Ltd.;2019;21;3;0,2;0,5;5,1;0,846597;0;0;0;10;22
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2010;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2011;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2012;15;0;0;0;0;0;0;1;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2013;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2014;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2015;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2016;15;0;0;0;0;0;0;0;0;0;0
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2017;15;0;0;0;3,285714286;0,775047;0;0;0;7;10
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2018;15;7;0,153846154;0;3,307692308;0,822066;0;1;0;13;19
+Huachen Xinyuan Chongqing Automobile Co., Ltd.;2019;15;20;0;0;0,6875;0,809917355;0;0;0;16;10
+Huaian Sutong Municipal Machinery Co., Ltd.;2010;21;1;0;0;6,333333333;0,614958;0;0;0;3;6
+Huaian Sutong Municipal Machinery Co., Ltd.;2011;21;4;0,5;0;4,5;0,49382716;0;0;0;2;2
+Huaian Sutong Municipal Machinery Co., Ltd.;2012;21;6;0;0;7;0,734694;0;0;0;2;5
+Huaian Sutong Municipal Machinery Co., Ltd.;2013;21;8;0;0;6;0,5;0;0;0;1;2
+Huaian Sutong Municipal Machinery Co., Ltd.;2014;21;9;0;0;1,941176471;0,865014;0;0;0;17;2
+Huaian Sutong Municipal Machinery Co., Ltd.;2015;21;26;0;0;0;0;0;0;0;0;0
+Huaian Sutong Municipal Machinery Co., Ltd.;2016;21;26;0;0;0;0;0;0;0;0;0
+Huaian Sutong Municipal Machinery Co., Ltd.;2017;21;26;0;0;0;0;0;0;0;0;0
+Huaian Sutong Municipal Machinery Co., Ltd.;2018;21;26;0;0;0;0;0;0;0;0;0
+Huaian Sutong Municipal Machinery Co., Ltd.;2019;21;26;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2010;22;2;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2011;22;2;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2012;22;2;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2013;22;2;0,25;0;6,25;0,736;0;0;0;4;14
+Geely Sichuan Commercial Vehicle Co., Ltd.;2014;22;6;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2015;22;6;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2016;22;6;0;0;0;0;0;0;0;0;0
+Geely Sichuan Commercial Vehicle Co., Ltd.;2017;22;6;0;0;5,25;0,926304;3;0;2;8;8
+Geely Sichuan Commercial Vehicle Co., Ltd.;2018;22;14;0;0;7,210526316;0,949758;3;0;2;38;134
+Geely Sichuan Commercial Vehicle Co., Ltd.;2019;22;52;0,06;0,666666667;6,38;0,920195;7;0;2;50;110
+Jiangling Motor Holding Co., Ltd.;2010;18;0;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2011;18;0;0;0;5,8;0,901308;0;0;0;5;6
+Jiangling Motor Holding Co., Ltd.;2012;18;5;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2013;18;5;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2014;18;5;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2015;18;5;0;0;4,5;0,641975309;0;0;0;2;3
+Jiangling Motor Holding Co., Ltd.;2016;18;7;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2017;18;7;0;0;0;0;0;0;0;0;0
+Jiangling Motor Holding Co., Ltd.;2018;18;7;1,06;0,037023852;2;0,9172;0;0;0;50;89
+Jiangling Motor Holding Co., Ltd.;2019;18;57;0,111111111;0,5;5,055555556;0,937568;0;0;0;18;8
+Jiangling Motors Co., Ltd.;2010;25;1;0,230769231;0;4;0,923817;0;0;0;13;45
+Jiangling Motors Co., Ltd.;2011;25;14;0,18;0,716049383;5,04;0,963781809;1;0;1;50;118
+Jiangling Motors Co., Ltd.;2012;25;64;0,142857143;0,5;5,785714286;0,899253;0;0;0;14;22
+Jiangling Motors Co., Ltd.;2013;25;78;0,125;0;5,9375;0,926537;0;0;0;16;24
+Jiangling Motors Co., Ltd.;2014;25;94;0,714285714;0,444444444;5,666666667;0,948096886;0;0;0;21;69
+Jiangling Motors Co., Ltd.;2015;25;115;0,384615385;0,48;5,615384615;0,913868;1;0;1;13;30
+Jiangling Motors Co., Ltd.;2016;25;128;0,24;0,5;6,4;0,94875;1;0;6;25;82
+Jiangling Motors Co., Ltd.;2017;25;153;0,622641509;0,168962351;4,509433962;0,936713293;0;0;0;53;177
+Jiangling Motors Co., Ltd.;2018;25;206;0,444444444;0,421296296;6,432098765;0,955633;0;0;0;81;182
+Jiangling Motors Co., Ltd.;2019;25;287;0,324324324;0,520062;5,405405405;0,9595;0;0;0;111;309
+Jiangsu Anhua Automobile Co., Ltd.;2010;16;0;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2011;16;0;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2012;16;0;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2013;16;0;0;0;10;0,6;0;0;0;1;1
+Jiangsu Anhua Automobile Co., Ltd.;2014;16;1;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2015;16;1;0;0;0;0;0;0;0;2;0
+Jiangsu Anhua Automobile Co., Ltd.;2016;16;3;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2017;16;3;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2018;16;3;0;0;0;0;0;0;0;0;0
+Jiangsu Anhua Automobile Co., Ltd.;2019;16;3;0;0;0;0;0;0;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2010;16;0;0;0;0;0;0;0;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2011;16;0;0;0;9;0,49382716;0;0;0;1;22
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2012;16;1;0;0;3;0;0;0;0;1;11
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2013;16;2;0;0;3,5;0,244898;0;0;0;2;10
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2014;16;4;0;0;0;0;0;1;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2015;16;4;0;0;0;0;0;0;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2016;16;4;0;0;4;0,375;0;1;0;1;2
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2017;16;5;0;0;0;0;0;1;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2018;16;5;0;0;0;0;0;1;0;0;0
+Jiangsu Aoxin New Energy Vehicle Co., Ltd.;2019;16;5;0;0;4,5;0,853224;0;0;0;6;3
+Jiangsu Changlong Bus Co., Ltd.;2010;38;2;3;0;1;0;0;0;0;1;12
+Jiangsu Changlong Bus Co., Ltd.;2011;38;3;0;0;0;0;0;0;0;0;0
+Jiangsu Changlong Bus Co., Ltd.;2012;38;3;0;0;6,333333333;0,83518;0;0;0;6;29
+Jiangsu Changlong Bus Co., Ltd.;2013;38;9;0;0;8;0,21875;0;0;0;1;9
+Jiangsu Changlong Bus Co., Ltd.;2014;38;10;0;0;5;0,32;0;0;0;1;0
+Jiangsu Changlong Bus Co., Ltd.;2015;38;11;0,666666667;0,5;5;0,835555556;0;0;0;3;1
+Jiangsu Changlong Bus Co., Ltd.;2016;38;14;0;0;0;0;0;0;0;0;0
+Jiangsu Changlong Bus Co., Ltd.;2017;38;14;0;0;0;0;0;1;0;0;0
+Jiangsu Changlong Bus Co., Ltd.;2018;38;14;0;0;0,1;0;0;1;0;10;2
+Jiangsu Changlong Bus Co., Ltd.;2019;38;24;0;0;0;0;0;0;0;1;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2010;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2011;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2012;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2013;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2014;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2015;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2016;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2017;4;0;0;0;0;0;0;0;0;0;0
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2018;4;0;0;0;6,75;0,866941;1;0;6;4;6
+Jiangsu Jimai New Energy Vehicle Co., Ltd.;2019;4;4;0;0;3,333333333;0,34;1;0;6;3;2
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2010;20;0;0;0;2,333333333;0,666666667;0;0;0;9;9
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2011;20;9;0;0;7,333333333;0,731405;0;0;0;3;1
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2012;20;12;0;0;2;0,64;0;0;0;5;8
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2013;20;17;0;0;0;0;0;0;0;1;0
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2014;20;18;0;0;7,5;0,48;0;0;0;2;9
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2015;20;20;0;0;0;0;0;0;0;1;0
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2016;20;21;0,666666667;0,625;4,5;0,894376;0;0;0;6;41
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2017;20;27;0;0;0;0;0;0;0;0;0
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2018;20;27;0;0;0;0;0;0;0;0;0
+Jiangsu Jiulong Automobile Manufacturing Co., Ltd.;2019;20;27;0;0;0;0;0;0;0;2;0
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2011;20;0;0;0;0;0;0;1;0;0;0
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2012;20;0;0;0;0;0;0;0;0;0;0
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2013;20;0;0;0;6,464285714;0,899423;0;0;0;28;28
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2014;20;28;0;0;0;0;0;0;0;0;0
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2015;20;28;0;0;0,9;0,691358025;0;0;0;10;2
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2016;20;38;0,095238095;0;2,238095238;0,903576;0;0;0;21;21
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2017;20;59;0,03030303;0;2,287878788;0,939082;0;0;0;66;60
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2018;20;125;0;0;1,142857143;0,828125;0;0;0;28;12
+Jiangsu Kawei Automotive Industry Group Co., Ltd.;2019;20;153;0;0;5,666666667;0,809689;0;0;0;3;8
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2010;20;7;0;0;3,333333333;0,633333333;0;1;0;9;19
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2011;20;16;0;0;7;0,693877551;0;0;0;1;3
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2012;20;17;0,054545455;0;5,090909091;0,877041;0;1;0;55;71
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2013;20;72;0,066666667;0;5,866666667;0,881715;0;1;0;15;12
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2014;20;87;0;0;0;0;0;0;0;12;9
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2015;20;99;0;0;0;0;0;0;0;3;0
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2016;20;102;0;0;0;0;0;0;0;0;0
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2017;20;102;0;0;0;0;0;0;0;0;0
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2018;20;102;0,1;0;6,4;0,762695;0;0;0;10;15
+Jiangsu Kawei Special Vehicle Manufacturing Co., Ltd.;2019;20;112;0;0;0;0;0;0;0;0;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2010;24;0;0;0;0;0;0;0;0;0;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2011;24;0;0;0;0;0;0;0;0;0;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2012;24;0;0;0;0;0;0;0;0;0;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2013;24;0;0;0;0;0;0;1;0;3;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2014;24;3;0;0;0;0;0;0;0;0;0
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2015;24;3;0;0;6;0,666667;0;0;0;1;2
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2016;24;4;0;0;4,272727273;0,884563;0;0;0;11;38
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2017;24;15;0;0;4,5;0,87037;0;0;0;8;9
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2018;24;23;0;0;7,5;0,936111111;0;0;0;8;2
+Jiangsu Ludi Fangzhou New Energy Vehicle Co., Ltd.;2019;24;31;0;0;0;0;0;0;0;6;3
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2010;22;0;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2011;22;0;0;0;5,666666667;0,802768;0;0;0;3;1
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2012;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2013;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2014;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2015;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2016;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2017;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2018;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Yinbao Special Vehicle Co., Ltd.;2019;22;3;0;0;0;0;0;0;0;0;0
+Jiangsu Friendship Automobile Co., Ltd.;2010;24;3;0;0;4,25;0,816609;0;0;0;4;2
+Jiangsu Friendship Automobile Co., Ltd.;2011;24;7;0,2;0;5,8;0,794293;0;0;0;5;5
+Jiangsu Friendship Automobile Co., Ltd.;2012;24;12;0,333333333;0,5;6,833333333;0,868531;0;0;0;6;17
+Jiangsu Friendship Automobile Co., Ltd.;2013;24;18;0;0;7,333333333;0,797521;0;0;0;3;4
+Jiangsu Friendship Automobile Co., Ltd.;2014;24;21;1;0,666666667;7;0,9161;0;0;0;3;9
+Jiangsu Friendship Automobile Co., Ltd.;2015;24;24;0;0;0;0;0;0;0;0;0
+Jiangsu Friendship Automobile Co., Ltd.;2016;24;24;0;0;4;0,75;0;0;0;1;0
+Jiangsu Friendship Automobile Co., Ltd.;2017;24;25;0;0;0;0;0;0;0;0;0
+Jiangsu Friendship Automobile Co., Ltd.;2018;24;25;0;0;0;0;0;0;0;0;0
+Jiangsu Friendship Automobile Co., Ltd.;2019;24;25;0;0;0;0;0;0;0;0;0
+Jiangsu Yueda Special Vehicle Co., Ltd.;2010;17;5;0;0;3,666666667;0,297520661;1;1;1;3;0
+Jiangsu Yueda Special Vehicle Co., Ltd.;2011;17;8;0;0;7;0,72;0;0;0;5;17
+Jiangsu Yueda Special Vehicle Co., Ltd.;2012;17;13;0;0;4,7;0,541421;0;0;0;10;15
+Jiangsu Yueda Special Vehicle Co., Ltd.;2013;17;23;0;0;3;0,277777778;0;0;0;2;7
+Jiangsu Yueda Special Vehicle Co., Ltd.;2014;17;25;0,666666667;0,5;3,333333333;0,84;0;0;0;3;19
+Jiangsu Yueda Special Vehicle Co., Ltd.;2015;17;28;0;0;6,4;0,119141;0;0;0;5;20
+Jiangsu Yueda Special Vehicle Co., Ltd.;2016;17;33;0;0;3,285714286;0,548204;0;0;0;7;15
+Jiangsu Yueda Special Vehicle Co., Ltd.;2017;17;40;0;0;0,5;0,56;0;0;0;10;18
+Jiangsu Yueda Special Vehicle Co., Ltd.;2018;17;50;0;0;6,466666667;0,925709;0;0;0;15;8
+Jiangsu Yueda Special Vehicle Co., Ltd.;2019;17;65;0,0625;0;8,0625;0,782525;0;0;0;16;13
+Jiangxi Bonluck Bus Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Jiangxi Bonluck Bus Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+Jiangxi Bonluck Bus Co., Ltd.;2012;12;0;0;0;0;0;0;1;0;0;0
+Jiangxi Bonluck Bus Co., Ltd.;2013;12;0;0;0;5,181818182;0,906741;0;0;0;11;103
+Jiangxi Bonluck Bus Co., Ltd.;2014;12;11;0;0;9;0,567901235;0;0;0;1;18
+Jiangxi Bonluck Bus Co., Ltd.;2015;12;12;0;0;0;0;0;0;0;0;0
+Jiangxi Bonluck Bus Co., Ltd.;2016;12;12;2;0;3;0,444444445;1;0;1;1;2
+Jiangxi Bonluck Bus Co., Ltd.;2017;12;13;0;0;3,333333333;0,782857;0;0;0;21;25
+Jiangxi Bonluck Bus Co., Ltd.;2018;12;34;0;0;2,25;0,790123;0;0;0;8;18
+Jiangxi Bonluck Bus Co., Ltd.;2019;12;42;0,428571429;0;11,28571429;0,870694;0;0;0;7;10
+Jiangxi Changhe Automobile Co., Ltd.;2010;14;0;1;0;4;0;0;0;0;1;8
+Jiangxi Changhe Automobile Co., Ltd.;2011;14;1;0;0;9;0,617283951;0;1;0;1;0
+Jiangxi Changhe Automobile Co., Ltd.;2012;14;2;0;0;3;0;0;0;0;1;4
+Jiangxi Changhe Automobile Co., Ltd.;2013;14;3;0;0;0;0;0;0;0;0;0
+Jiangxi Changhe Automobile Co., Ltd.;2014;14;3;0;0;0;0;0;0;0;0;0
+Jiangxi Changhe Automobile Co., Ltd.;2015;14;3;0;0;5,875;0,85378;0;1;0;8;5
+Jiangxi Changhe Automobile Co., Ltd.;2016;14;11;0;0;6,222222222;0,873087;0;0;0;9;19
+Jiangxi Changhe Automobile Co., Ltd.;2017;14;20;0,166666667;0;5,458333333;0,941903;0;0;0;24;49
+Jiangxi Changhe Automobile Co., Ltd.;2018;14;44;0,095238095;0;1;0,843537;0;1;0;21;23
+Jiangxi Changhe Automobile Co., Ltd.;2019;14;65;0,05;0;3,7;0,880205;0;0;0;20;19
+Jiangxi Dacheng Automobile Co., Ltd.;2010;26;0;0;0;0;0;0;1;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2011;26;0;0;0;0;0;0;0;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2012;26;0;0;0;0;0;0;0;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2013;26;0;0;0;0;0;0;0;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2014;26;0;0;0;0;0;0;0;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2015;26;0;0;0;0;0;0;0;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2016;26;0;0;0;3;0,691358025;0;0;0;3;5
+Jiangxi Dacheng Automobile Co., Ltd.;2017;26;3;0;0;0;0;0;1;0;0;0
+Jiangxi Dacheng Automobile Co., Ltd.;2018;26;3;0;0;6,6;0,92562;0;0;0;5;0
+Jiangxi Dacheng Automobile Co., Ltd.;2019;26;8;0,25;0,5;2,875;0,89225;1;0;3;8;8
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2010;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2011;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2012;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2013;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2014;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2015;7;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2016;7;0;1;0;3;0;0;0;0;1;0
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2017;7;1;0;0;6,2;0,826223;0;0;0;5;54
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2018;7;6;0,153846154;0,611111111;6,794871795;0,931007;0;1;0;39;111
+Jiangxi Jiangling Group New Energy Vehicle Co., Ltd.;2019;7;45;0,225806452;0,408163265;6,35483871;0,949264;0;0;0;31;60
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2010;18;2;0;0;0;0;0;1;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2011;18;2;0;0;5;0,32;0;1;0;1;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2012;18;3;0;0;7;0,704082;0;0;0;2;1
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2013;18;5;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2014;18;5;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2015;18;5;0;0;5,5;0,743802;0;0;0;2;13
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2016;18;7;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2017;18;7;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2018;18;7;0;0;0;0;0;0;0;0;0
+Jiangxi Jiangling Automobile Group Modification Co., Ltd.;2019;18;7;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2010;8;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2011;8;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2012;8;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2013;8;0;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2014;8;0;0;0;0;0;0;1;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2015;8;0;0;0;0;0;0;1;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2016;8;0;0;0;5;0,32;0;0;0;1;5
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2017;8;1;0;0;0;0;0;1;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2018;8;1;0;0;0;0;0;0;0;0;0
+Jiangxi Jiufa Special Vehicle Co., Ltd.;2019;8;1;0;0;0;0;0;1;0;0;0
+Jiangxi Kaima Balujia Bus Co., Ltd.;2010;53;0;0;0;0;0;0;0;0;0;0
+Jiangxi Kaima Balujia Bus Co., Ltd.;2011;53;0;0;0;0;0;0;0;0;0;0
+Jiangxi Kaima Balujia Bus Co., Ltd.;2012;53;0;0;0;6;0,666666667;0;0;0;1;2
+Jiangxi Kaima Balujia Bus Co., Ltd.;2013;53;1;0;0;4;0;0;0;0;1;9
+Jiangxi Kaima Balujia Bus Co., Ltd.;2014;53;2;0;0;6,5;0,733728;0;0;0;2;4
+Jiangxi Kaima Balujia Bus Co., Ltd.;2015;53;4;0;0;7,5;0,755555556;0;0;0;2;10
+Jiangxi Kaima Balujia Bus Co., Ltd.;2016;53;6;0;0;4;0,625;0;0;0;1;10
+Jiangxi Kaima Balujia Bus Co., Ltd.;2017;53;7;0;0;0;0;0;0;0;1;3
+Jiangxi Kaima Balujia Bus Co., Ltd.;2018;53;8;0;0;2,333333333;0,693877551;0;0;0;3;7
+Jiangxi Kaima Balujia Bus Co., Ltd.;2019;53;11;0;0;1,666666667;0,72;0;0;0;3;0
+Jiangxi Isuzu Motors Co., Ltd.;2010;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2011;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2012;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2013;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2014;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2015;29;0;0;0;0;0;0;0;0;0;0
+Jiangxi Isuzu Motors Co., Ltd.;2016;29;0;0;0;5,5;0,644628099;0;0;0;2;8
+Jiangxi Isuzu Motors Co., Ltd.;2017;29;2;0;0;0;0;0;0;0;1;5
+Jiangxi Isuzu Motors Co., Ltd.;2018;29;3;0;0;1,5;0,722222223;0;0;0;4;0
+Jiangxi Isuzu Motors Co., Ltd.;2019;29;7;0;0;0;0;0;0;0;6;3
+Jiangxi Yichun Bus Factory Co., Ltd.;2010;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2011;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2012;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2013;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2014;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2015;19;0;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2016;19;0;0;0;2,75;0,644628099;0;0;0;4;5
+Jiangxi Yichun Bus Factory Co., Ltd.;2017;19;4;0;0;0;0;0;0;0;3;2
+Jiangxi Yichun Bus Factory Co., Ltd.;2018;19;7;0;0;0;0;0;0;0;0;0
+Jiangxi Yichun Bus Factory Co., Ltd.;2019;19;7;0;0;0;0;0;0;0;3;1
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2010;26;0;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2011;26;0;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2012;26;0;0;0;7;0,724489796;0;0;0;2;8
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2013;26;2;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2014;26;2;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2015;26;2;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2016;26;2;0;0;5;0;0;1;0;1;11
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2017;26;3;0;0;0;0;0;0;0;1;5
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2018;26;4;0;0;0;0;0;0;0;0;0
+Jinhua Youngman Automobile Manufacturing Co., Ltd.;2019;26;4;0;0;0;0;0;0;0;0;0
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2010;24;3;0,142857143;0,444444444;3,238095238;0,908737;0;0;0;21;153
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2011;24;24;0,428571429;0;4,571428571;0,828125;1;0;3;7;20
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2012;24;31;0;0;7,333333333;0,838843;0;0;0;3;5
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2013;24;34;0,111111111;0;6,666666667;0,901666667;0;0;0;9;8
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2014;24;43;0,555555556;0,72;6,555555556;0,904338;1;0;3;9;35
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2015;24;52;0,272727273;0,617283951;5,666666667;0,895879;2;1;3;33;112
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2016;24;85;0,192982456;0,611570248;6,228070175;0,953366396;1;1;1;57;226
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2017;24;142;0,352941176;0;4,176470588;0,937512;0;0;0;17;39
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2018;24;159;0;0;2,526315789;0,866319;2;0;1;38;99
+King Long United Automotive Industry (Suzhou) Co., Ltd.;2019;24;197;0,058823529;0;2,294117647;0,766601;0;0;0;17;32
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2015;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2016;9;0;0;0;0;0;0;0;0;0;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2017;9;0;0;0;0;0;0;0;0;2;4
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2018;9;2;0;0;1;0;0;1;0;1;0
+Lanzhou LS Group Lantuo Agricultural Equipment Co., Ltd.;2019;9;3;0;0;0;0;0;0;0;1;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2010;16;2;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2011;16;2;0;0;7,666666667;0,873346;1;0;2;3;11
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2012;16;5;0;0;6,666666667;0,79;1;0;2;3;8
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2013;16;8;0;0;7;0,89546;1;0;2;7;21
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2014;16;15;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2015;16;15;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2016;16;15;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2017;16;15;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2018;16;15;0;0;0;0;0;0;0;0;0
+Lanzhou Geely Automobile Industry Co., Ltd. (Lanzhou Zhidou Electric Vehicle Co., Ltd.);2019;16;15;0;0;0;0;0;0;0;0;0
+LinkTour Automobile Co., Ltd.;2010;13;0;0;0;0;0;0;0;0;0;0
+LinkTour Automobile Co., Ltd.;2011;13;0;0;0;0;0;0;0;0;0;0
+LinkTour Automobile Co., Ltd.;2012;13;0;0,5;0;8,5;0,602076;0;0;0;2;4
+LinkTour Automobile Co., Ltd.;2013;13;2;0;0;6;0;0;0;0;1;0
+LinkTour Automobile Co., Ltd.;2014;13;3;0;0;6,166666667;0,572681;0;0;0;6;2
+LinkTour Automobile Co., Ltd.;2015;13;9;0;0;5;0,81;0;0;0;4;15
+LinkTour Automobile Co., Ltd.;2016;13;13;0;0;0;0;0;0;0;0;0
+LinkTour Automobile Co., Ltd.;2017;13;13;0;0;0;0;0;0;0;0;0
+LinkTour Automobile Co., Ltd.;2018;13;13;0;0;6;0,75;0;0;0;2;0
+LinkTour Automobile Co., Ltd.;2019;13;15;0;0;0;0;0;0;0;0;0
+Liuzhou Wuling Motors Industry Co., Ltd.;2010;16;2;0;0;0;0;0;0;0;0;0
+Liuzhou Wuling Motors Industry Co., Ltd.;2011;16;2;0;0;0;0;0;0;0;0;0
+Liuzhou Wuling Motors Industry Co., Ltd.;2012;16;2;0,666666667;0,625;6,333333333;0,861496;1;0;2;6;12
+Liuzhou Wuling Motors Industry Co., Ltd.;2013;16;8;0,1875;0,666666667;5,8125;0,939762;1;1;2;16;46
+Liuzhou Wuling Motors Industry Co., Ltd.;2014;16;24;1;0,743801653;4,636363636;0,929642;1;0;2;11;29
+Liuzhou Wuling Motors Industry Co., Ltd.;2015;16;35;0,142857143;0;6,428571429;0,923457;1;1;2;7;32
+Liuzhou Wuling Motors Industry Co., Ltd.;2016;16;42;0,111111111;0;6,611111111;0,907845;1;0;2;18;22
+Liuzhou Wuling Motors Industry Co., Ltd.;2017;16;60;0;0;1,655172414;0,878472;1;1;2;29;18
+Liuzhou Wuling Motors Industry Co., Ltd.;2018;16;89;0;0;0,954545455;0,702948;1;1;2;22;33
+Liuzhou Wuling Motors Industry Co., Ltd.;2019;16;111;0;0;1,538461538;0,79625;1;1;2;26;24
+Liuzhou Yanlong Automobile Co., Ltd.;2010;23;0;0;0;5;0,32;0;1;0;1;3
+Liuzhou Yanlong Automobile Co., Ltd.;2011;23;1;0;0;5;0,48;0;1;0;1;2
+Liuzhou Yanlong Automobile Co., Ltd.;2012;23;2;0,333333333;0;5;0,782222223;0;0;0;3;6
+Liuzhou Yanlong Automobile Co., Ltd.;2013;23;5;0;0;0;0;0;1;0;0;0
+Liuzhou Yanlong Automobile Co., Ltd.;2014;23;5;0;0;7,25;0,834721;0;1;0;4;16
+Liuzhou Yanlong Automobile Co., Ltd.;2015;23;9;0;0;0;0;0;1;0;0;0
+Liuzhou Yanlong Automobile Co., Ltd.;2016;23;9;0;0;0;0;0;0;0;0;0
+Liuzhou Yanlong Automobile Co., Ltd.;2017;23;9;0,4;0;5,6;0,834184;0;0;0;5;47
+Liuzhou Yanlong Automobile Co., Ltd.;2018;23;14;0;0;0;0;0;0;0;0;0
+Liuzhou Yanlong Automobile Co., Ltd.;2019;23;14;0;0;6;0,722222223;0;0;0;1;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2010;20;0;0;0;3,5;0,775510204;0;0;0;2;11
+Longyan Changfeng Special Vehicle Co., Ltd.;2011;20;2;0;0;0;0;0;0;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2012;20;2;0;0;0;0;0;0;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2013;20;2;0;0;0;0;0;0;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2014;20;2;0;0;0;0;0;1;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2015;20;2;0;0;0;0;0;0;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2016;20;2;0;0;4,5;0,833333334;0;0;0;4;8
+Longyan Changfeng Special Vehicle Co., Ltd.;2017;20;6;0;0;5;0,705;0;0;0;4;8
+Longyan Changfeng Special Vehicle Co., Ltd.;2018;20;10;0;0;0;0;0;0;0;0;0
+Longyan Changfeng Special Vehicle Co., Ltd.;2019;20;10;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2010;15;1;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2011;15;1;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2012;15;1;0;0;7;0,448979592;0;0;0;1;2
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2013;15;2;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2014;15;2;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2015;15;2;0;0;16;0,6875;0;0;0;1;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2016;15;3;0;0;0;0;0;0;0;1;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2017;15;4;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2018;15;4;0;0;0;0;0;0;0;0;0
+Luoyang CIMC Lingyu Automobile Co., Ltd.;2019;15;4;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2010;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2011;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2012;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2013;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2014;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2015;24;0;0;0;0;0;0;0;0;0;0
+Peony Automobile Co., Ltd.;2016;24;0;0;0;7,666666667;0,875236;0;0;0;6;4
+Peony Automobile Co., Ltd.;2017;24;6;0;0;0;0;0;1;0;0;0
+Peony Automobile Co., Ltd.;2018;24;6;0;0;0;0;0;0;0;6;2
+Peony Automobile Co., Ltd.;2019;24;12;0;0;0;0;0;0;0;1;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2010;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2011;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2012;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2013;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2014;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2015;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2016;5;0;0;0;0;0;0;0;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2017;5;0;0;0;0;0;0;1;0;0;0
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2018;5;0;0;0;2,8;0,778061;0;1;0;10;14
+Nanjing Hengtian Lingrui Automobile Co., Ltd.;2019;5;10;0;0;2,5;0,7;0;0;0;4;7
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2010;22;0;0;0;0;0;0;0;0;0;0
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2011;22;0;0;0;0;0;0;0;0;0;0
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2012;22;0;0;0;0;0;0;0;0;0;0
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2013;22;0;0;0;0;0;0;0;0;0;0
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2014;22;0;0;0;6,714285714;0,862331;0;0;0;21;35
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2015;22;21;0;0;6,318181818;0,948709;0;0;0;22;14
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2016;22;43;0;0;4,111111111;0,920542;0;0;0;27;15
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2017;22;70;0,041666667;0;2,333333333;0,921556;6;0;1;24;29
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2018;22;94;0;0;0,708333333;0,622837;0;0;0;24;15
+Nanjing Golden Dragon Bus Manufacturing Co., Ltd.;2019;22;118;0,098039216;0,48;1,901960784;0,911680306;0;0;0;51;43
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2010;19;2;0;0;3,5;0,734693878;0;0;0;2;0
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2011;19;4;0;0;0;0;0;0;0;0;0
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2012;19;4;0;0;0;0;0;0;0;7;17
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2013;19;11;0;0;0;0;0;0;0;0;0
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2014;19;11;0,333333333;0;8;0,489583;0;0;0;3;6
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2015;19;14;0;0;5,25;0,834467;0;0;0;4;3
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2016;19;18;0;0;0;0;0;0;0;0;0
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2017;19;18;0;0;2,25;0,567901235;0;0;0;4;3
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2018;19;22;0;0;0;0;0;0;0;0;0
+Nanjing Jinchangjiang Traffic Facilities Co., Ltd.;2019;19;22;0;0;2,5;0,857777778;1;0;1;12;5
+Chery Jaguar Land Rover Automotive Co., Ltd.;2010;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2011;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2012;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2013;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2014;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2015;10;0;0;0;0;0;0;0;0;0;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2016;10;0;0;0;2;0,5;0;0;0;1;1
+Chery Jaguar Land Rover Automotive Co., Ltd.;2017;10;1;0;0;2;0,277777778;0;0;0;3;5
+Chery Jaguar Land Rover Automotive Co., Ltd.;2018;10;4;1;0,5;8;0,890625;0;0;0;2;0
+Chery Jaguar Land Rover Automotive Co., Ltd.;2019;10;6;0;0;8;0;0;0;0;1;0
+Chery Automobile Co., Ltd.;2010;25;1153;0,140877598;0,730986294;4,739030023;0,977806562;1;1;4;433;2625
+Chery Automobile Co., Ltd.;2011;25;1586;0,177966102;0,787664399;5;0,981175;0;1;0;590;3282
+Chery Automobile Co., Ltd.;2012;25;2176;0,231775701;0,787591;5,213084112;0,976256026;0;1;0;535;2915
+Chery Automobile Co., Ltd.;2013;25;2711;0,263922518;0,795798;5,462469734;0,9773834;0;1;0;413;2525
+Chery Automobile Co., Ltd.;2014;25;3124;0,23573201;0,810858726;5,7617866;0,977148;0;1;0;403;2567
+Chery Automobile Co., Ltd.;2015;25;3527;0,239726027;0,728344671;5,737442922;0,975569;0;1;0;438;2181
+Chery Automobile Co., Ltd.;2016;25;3965;0,12345679;0,604897959;5,807760141;0,971738;0;1;0;567;2332
+Chery Automobile Co., Ltd.;2017;25;4532;0,129464286;0,663495838;5,9375;0,968287;0;0;0;448;1509
+Chery Automobile Co., Ltd.;2018;25;4980;0,123644252;0,650661742;6,885032538;0,973785;1;0;1;461;1333
+Chery Automobile Co., Ltd.;2019;25;5441;0,161209068;0,572265625;6,82115869;0,972589;3;1;6;397;612
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2011;21;0;0;0;0;0;0;0;0;0;0
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2012;21;0;0;0;0;0;0;0;0;0;0
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2013;21;0;0,25;0;6,5;0,819527;0;1;0;4;13
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2014;21;4;0,019607843;0;5,921568627;0,922723;0;1;0;51;95
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2015;21;55;0,03125;0;6,25;0,93005;0;0;0;32;76
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2016;21;87;0,06557377;0,625;6,983606557;0,949569;0;1;0;61;112
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2017;21;148;0,071428571;0,444444444;5,523809524;0,94181;0;0;0;42;128
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2018;21;190;0,222222222;0,64;6,288888889;0,951841;0;1;0;45;65
+Chery Commercial Vehicle (Anhui) Co., Ltd.;2019;21;235;0,015384615;0;6,507692308;0,945112;0;0;0;65;96
+Chery Wanda Guizhou Bus Co., Ltd.;2010;22;0;0;0;0;0;0;0;0;0;0
+Chery Wanda Guizhou Bus Co., Ltd.;2011;22;0;0;0;0;0;0;0;0;0;0
+Chery Wanda Guizhou Bus Co., Ltd.;2012;22;0;0;0;0;0;0;0;0;0;0
+Chery Wanda Guizhou Bus Co., Ltd.;2013;22;0;0;0;4;0,5;0;0;0;1;0
+Chery Wanda Guizhou Bus Co., Ltd.;2014;22;1;0;0;6,5;0,662722;0;1;0;2;11
+Chery Wanda Guizhou Bus Co., Ltd.;2015;22;3;0;0;0;0;0;0;0;0;0
+Chery Wanda Guizhou Bus Co., Ltd.;2016;22;3;0;0;6,5;0,686391;0;1;0;2;0
+Chery Wanda Guizhou Bus Co., Ltd.;2017;22;5;0;0;1,2;0,5;0;0;0;5;0
+Chery Wanda Guizhou Bus Co., Ltd.;2018;22;10;0;0;0;0;0;0;0;14;12
+Chery Wanda Guizhou Bus Co., Ltd.;2019;22;24;0;0;0,5;0;0;0;0;14;5
+Chery New Energy Automobile Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Chery New Energy Automobile Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+Chery New Energy Automobile Co., Ltd.;2012;12;0;0;0;0;0;0;0;0;0;0
+Chery New Energy Automobile Co., Ltd.;2013;12;0;0;0;0;0;0;0;0;0;0
+Chery New Energy Automobile Co., Ltd.;2014;12;0;6;0,5;4;0,375;0;0;0;1;1
+Chery New Energy Automobile Co., Ltd.;2015;12;1;0;0;0;0;0;1;0;0;0
+Chery New Energy Automobile Co., Ltd.;2016;12;1;0,025316456;0,5;4,075949367;0,732148;0;1;0;79;233
+Chery New Energy Automobile Co., Ltd.;2017;12;80;0,5;0;6;0,809027778;0;0;0;4;13
+Chery New Energy Automobile Co., Ltd.;2018;12;84;0,114285714;0,375;8,628571429;0,918073769;0;0;0;35;84
+Chery New Energy Automobile Co., Ltd.;2019;12;119;0,259259259;0,734693878;7,209876543;0,937969;1;1;1;81;141
+Qingdao Hailong Machinery Group Co., Ltd.;2010;22;3;0;0;0;0;0;0;0;0;0
+Qingdao Hailong Machinery Group Co., Ltd.;2011;22;3;0;0;4;0,375;0;1;0;1;0
+Qingdao Hailong Machinery Group Co., Ltd.;2012;22;4;0;0;0;0;0;0;0;4;0
+Qingdao Hailong Machinery Group Co., Ltd.;2013;22;8;0;0;0;0;0;1;0;2;8
+Qingdao Hailong Machinery Group Co., Ltd.;2014;22;10;0;0;0;0;0;1;0;1;0
+Qingdao Hailong Machinery Group Co., Ltd.;2015;22;11;0;0;0;0;0;1;0;0;0
+Qingdao Hailong Machinery Group Co., Ltd.;2016;22;11;0;0;0;0;0;0;0;0;0
+Qingdao Hailong Machinery Group Co., Ltd.;2017;22;11;0;0;0;0;0;1;0;0;0
+Qingdao Hailong Machinery Group Co., Ltd.;2018;22;11;0;0;0;0;0;1;0;1;0
+Qingdao Hailong Machinery Group Co., Ltd.;2019;22;12;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2010;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2011;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2012;37;0;0;0;0;0;0;1;0;0;0
+Qingling Motors Co., Ltd.;2013;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2014;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2015;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2016;37;0;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2017;37;0;0;0;0;0;1;0;2;2;6
+Qingling Motors Co., Ltd.;2018;37;2;0;0;0;0;0;0;0;0;0
+Qingling Motors Co., Ltd.;2019;37;2;0;0;0;0;1;0;2;1;2
+Sany Automobile Manufacturing Co., Ltd.;2010;19;22;0;0;0;0;0;1;0;0;0
+Sany Automobile Manufacturing Co., Ltd.;2011;19;22;3;0,666666667;4;0,375;0;1;0;1;3
+Sany Automobile Manufacturing Co., Ltd.;2012;19;23;0;0;0;0;0;0;0;0;0
+Sany Automobile Manufacturing Co., Ltd.;2013;19;23;0,038834951;0,625;5,572815534;0,949659;0;0;0;103;310
+Sany Automobile Manufacturing Co., Ltd.;2014;19;126;0,172413793;0,32;6,034482759;0,929878;0;1;0;58;159
+Sany Automobile Manufacturing Co., Ltd.;2015;19;184;0;0;7,285714286;0,928105;0;0;0;14;34
+Sany Automobile Manufacturing Co., Ltd.;2016;19;198;0,033898305;0,5;5,93220339;0,959478;0;0;0;59;150
+Sany Automobile Manufacturing Co., Ltd.;2017;19;257;0,024390244;0;5,097560976;0,895538;0;1;0;41;55
+Sany Automobile Manufacturing Co., Ltd.;2018;19;298;0,025316456;0,5;1,924050633;0,93222;0;1;0;79;91
+Sany Automobile Manufacturing Co., Ltd.;2019;19;377;0,06504065;0,75;3,910569106;0,964726;0;1;0;123;178
+Xiamen King Long United Automotive Industry Co., Ltd.;2010;34;6;0;0;0;0;0;0;0;0;0
+Xiamen King Long United Automotive Industry Co., Ltd.;2011;34;6;0;0;6;0,82716;0;0;0;3;14
+Xiamen King Long United Automotive Industry Co., Ltd.;2012;34;9;0,272727273;0;6,818181818;0,930844;0;0;0;11;109
+Xiamen King Long United Automotive Industry Co., Ltd.;2013;34;20;0;0;5;0,8576;3;0;1;5;46
+Xiamen King Long United Automotive Industry Co., Ltd.;2014;34;25;0;0;0;0;0;0;0;2;16
+Xiamen King Long United Automotive Industry Co., Ltd.;2015;34;27;0,090909091;0;6,454545455;0,889109;0;0;0;11;92
+Xiamen King Long United Automotive Industry Co., Ltd.;2016;34;38;0;0;7;0,877551;0;1;0;4;1
+Xiamen King Long United Automotive Industry Co., Ltd.;2017;34;42;0;0;2,85;0,874731;4;0;1;20;122
+Xiamen King Long United Automotive Industry Co., Ltd.;2018;34;62;0,176470588;0,444444444;2,705882353;0,897921;0;0;0;17;37
+Xiamen King Long United Automotive Industry Co., Ltd.;2019;34;79;0,563636364;0,670135276;5,163636364;0,945968;1;0;1;55;161
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2010;30;0;1;0;1,5;0,444444445;1;0;1;2;13
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2011;30;2;0;0;0;0;0;0;0;0;0
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2012;30;2;0;0;0;0;0;0;0;0;0
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2013;30;2;0;0;0;0;0;0;0;0;0
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2014;30;2;0;0;0;0;0;0;0;0;0
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2015;30;2;0;0;6,5;0,781065;0;0;0;2;6
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2016;30;4;0;0;3,533333333;0,896404;0;1;0;15;87
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2017;30;19;0,166666667;0;4;0,91059;0;1;0;12;77
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2018;30;31;0;0;2,363636364;0,846154;0;0;0;11;15
+Xiamen Golden Dragon Travel Vehicle Co., Ltd.;2019;30;42;0;0;3,25;0,828402;0;0;0;8;15
+Xiamen XGMA Heavy Industry Co., Ltd.;2010;27;1;0;0;5;0,72;1;0;1;1;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2011;27;2;0;0;0;0;0;0;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2012;27;2;0;0;7;0,448979592;0;0;0;1;2
+Xiamen XGMA Heavy Industry Co., Ltd.;2013;27;3;0;0;0;0;0;0;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2014;27;3;0;0;0;0;0;0;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2015;27;3;0;0;0;0;0;0;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2016;27;3;0;0;0;0;0;0;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2017;27;3;0;0;0;0;0;1;0;0;0
+Xiamen XGMA Heavy Industry Co., Ltd.;2018;27;3;0;0;1;0;0;0;0;1;5
+Xiamen XGMA Heavy Industry Co., Ltd.;2019;27;4;0;0;7;0,448979592;0;0;0;1;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2016;6;0;0;0;0;0;0;0;0;0;0
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2017;6;0;0;0;5,729166667;0,878413;0;0;0;48;25
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2018;6;48;0,018867925;0;2,452830189;0,879171598;0;0;0;53;93
+Shandong Guojin Automobile Manufacturing Co., Ltd.;2019;6;101;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2010;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2011;25;1;0;0;0;0;0;1;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2012;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2013;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2014;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2015;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2016;25;1;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2017;25;1;0;0;6;0,805555556;0;0;0;2;2
+Shandong Kama Automobile Manufacturing Co., Ltd.;2018;25;3;0;0;0;0;0;0;0;0;0
+Shandong Kama Automobile Manufacturing Co., Ltd.;2019;25;3;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2011;11;0;0;0;0;0;0;1;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2012;11;0;0;0;6,5;0,627219;0;0;0;2;6
+Shandong Lichi New Energy Vehicle Co., Ltd.;2013;11;2;0;0;0;0;0;0;0;1;5
+Shandong Lichi New Energy Vehicle Co., Ltd.;2014;11;3;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2015;11;3;0;0;9;0,49382716;0;0;0;1;20
+Shandong Lichi New Energy Vehicle Co., Ltd.;2016;11;4;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2017;11;4;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2018;11;4;0;0;0;0;0;0;0;0;0
+Shandong Lichi New Energy Vehicle Co., Ltd.;2019;11;4;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2010;23;2;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2011;23;2;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2012;23;2;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2013;23;2;0;0;0;0;0;0;0;4;12
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2014;23;6;0,5;0;3,75;0,648888889;1;0;1;4;3
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2015;23;10;0;0;0,333333333;0;0;0;0;3;4
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2016;23;13;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2017;23;13;0;0;0;0;0;0;0;0;0
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2018;23;13;0;0;0;0;0;0;0;6;7
+Shandong Tangjun Ouling Automobile Manufacturing Co., Ltd.;2019;23;19;0;0;2,5;0,32;0;0;0;2;2
+Shandong Yixing Electric Vehicle Co., Ltd.;2010;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2011;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2012;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2013;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2014;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2015;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2016;19;0;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2017;19;0;0;0;0;0;1;0;3;2;1
+Shandong Yixing Electric Vehicle Co., Ltd.;2018;19;2;0;0;0;0;0;0;0;0;0
+Shandong Yixing Electric Vehicle Co., Ltd.;2019;19;2;0;0;0;0;0;0;0;1;5
+Shaanxi Tongjia Automobile Co., Ltd.;2010;13;0;0;0;0;0;0;0;0;0;0
+Shaanxi Tongjia Automobile Co., Ltd.;2011;13;0;0;0;0;0;0;0;0;0;0
+Shaanxi Tongjia Automobile Co., Ltd.;2012;13;0;0;0;7;0,244897959;1;0;2;1;1
+Shaanxi Tongjia Automobile Co., Ltd.;2013;13;1;0;0;0;0;0;0;0;0;0
+Shaanxi Tongjia Automobile Co., Ltd.;2014;13;1;0;0;0;0;0;0;0;0;0
+Shaanxi Tongjia Automobile Co., Ltd.;2015;13;1;0;0;6,909090909;0,878463;0;0;0;11;15
+Shaanxi Tongjia Automobile Co., Ltd.;2016;13;12;0;0;0;0;0;0;0;0;0
+Shaanxi Tongjia Automobile Co., Ltd.;2017;13;12;0;0;0,25;0;0;0;0;4;6
+Shaanxi Tongjia Automobile Co., Ltd.;2018;13;16;0;0;1,333333333;0,375;0;1;0;3;0
+Shaanxi Tongjia Automobile Co., Ltd.;2019;13;19;0;0;6;0,444444445;0;0;0;1;0
+SAIC Motor Co., Ltd.;2010;38;100;0,296296296;0,711806;4,580246914;0,948496;2;0;1;81;527
+SAIC Motor Co., Ltd.;2011;38;181;0,287234043;0,600823045;5,425531915;0,962575932;1;1;6;94;621
+SAIC Motor Co., Ltd.;2012;38;275;0,267857143;0,631111111;5,491071429;0,966187;3;0;1;112;662
+SAIC Motor Co., Ltd.;2013;38;387;0,228346457;0,501783591;6,031496063;0,963136;4;0;1;127;742
+SAIC Motor Co., Ltd.;2014;38;514;0,152671756;0,65;6,267175573;0,953972;0;0;0;131;786
+SAIC Motor Co., Ltd.;2015;38;645;0,122270742;0,767857143;6,179039301;0,967315861;3;0;1;229;1389
+SAIC Motor Co., Ltd.;2016;38;874;0,096446701;0,493074792;6,456852792;0,959322;0;0;0;197;712
+SAIC Motor Co., Ltd.;2017;38;1071;0,229571984;0,644068;6,887159533;0,954319;5;1;1;257;673
+SAIC Motor Co., Ltd.;2018;38;1328;0,167525773;0,766864;5,68814433;0,967151;16;0;1;388;623
+SAIC Motor Co., Ltd.;2019;38;1716;0,167567568;0,512487;5,735135135;0,965920508;16;0;1;370;300
+Shanghai Shenlong Bus Co., Ltd.;2010;21;0;0;0;3,066666667;0,881853;0;0;0;15;23
+Shanghai Shenlong Bus Co., Ltd.;2011;21;15;0;0;0;0;0;0;0;0;0
+Shanghai Shenlong Bus Co., Ltd.;2012;21;15;0;0;5,25;0,921643;0;0;0;12;30
+Shanghai Shenlong Bus Co., Ltd.;2013;21;27;0;0;0;0;0;0;0;0;0
+Shanghai Shenlong Bus Co., Ltd.;2014;21;27;0;0;7;0,752834;0;0;0;6;9
+Shanghai Shenlong Bus Co., Ltd.;2015;21;33;0;0;6;0,660494;0;0;0;3;3
+Shanghai Shenlong Bus Co., Ltd.;2016;21;36;0;0;0,25;0;0;0;0;4;3
+Shanghai Shenlong Bus Co., Ltd.;2017;21;40;0;0;0,125;0;0;1;0;8;2
+Shanghai Shenlong Bus Co., Ltd.;2018;21;48;0,045454545;0;1,681818182;0,847334;0;0;0;22;14
+Shanghai Shenlong Bus Co., Ltd.;2019;21;70;0;0;2,888888889;0,849112;0;0;0;9;1
+SAIC-GM-Wuling Automobile Co., Ltd.;2010;24;121;0,090909091;0,666666667;5,272727273;0,951315;0;0;0;33;95
+SAIC-GM-Wuling Automobile Co., Ltd.;2011;24;154;0,125;0,32;5,35;0,950257664;1;0;1;40;223
+SAIC-GM-Wuling Automobile Co., Ltd.;2012;24;194;0,135802469;0,429752066;6,259259259;0,935682;1;0;1;81;270
+SAIC-GM-Wuling Automobile Co., Ltd.;2013;24;275;0,183673469;0,444444444;6,87755102;0,949700182;1;0;1;98;311
+SAIC-GM-Wuling Automobile Co., Ltd.;2014;24;373;0,387387387;0,626284478;6,036036036;0,932497;0;0;0;111;352
+SAIC-GM-Wuling Automobile Co., Ltd.;2015;24;484;0,147540984;0,37654321;6,360655738;0,916712;1;0;1;122;243
+SAIC-GM-Wuling Automobile Co., Ltd.;2016;24;606;0,050228311;0,512396694;2,543378995;0,940543;1;0;1;219;292
+SAIC-GM-Wuling Automobile Co., Ltd.;2017;24;825;0,051470588;0,673469388;1,595588235;0,950413;5;0;1;272;398
+SAIC-GM-Wuling Automobile Co., Ltd.;2018;24;1097;0,099644128;0,561224;2,103202847;0,951498;0;0;0;281;282
+SAIC-GM-Wuling Automobile Co., Ltd.;2019;24;1378;0,29787234;0,561224;4,340425532;0,944600634;2;0;1;94;81
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2010;19;2;0;0;7;0;0;0;0;1;0
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2011;19;3;0,25;0;5,25;0,794785;0;0;0;8;15
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2012;19;11;0,125;0;5,625;0,795062;0;1;0;8;18
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2013;19;19;0;0;5;0,58;0;0;0;2;8
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2014;19;21;0,4;0,5;6;0,857777778;0;0;0;5;9
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2015;19;26;0;0;6;0,611111111;0;0;0;1;2
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2016;19;27;0;0;5;0,56;0;0;0;1;2
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2017;19;28;0;0;2,75;0,545454545;0;0;0;4;14
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2018;19;32;0;0;1,666666667;0,835555556;0;0;0;9;1
+SAIC-Iveco Hongyan Commercial Vehicle Co., Ltd.;2019;19;41;0;0;0;0;0;0;0;3;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2010;39;1;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2011;39;1;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2012;39;1;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2013;39;1;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2014;39;1;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2015;39;1;0,333333333;0;6,333333333;0,797784;0;0;0;3;37
+Shenzhen Dongfeng Automobile Co., Ltd.;2016;39;4;0;0;0;0;0;0;0;0;0
+Shenzhen Dongfeng Automobile Co., Ltd.;2017;39;4;0;0;7,8;0,817883;0;0;0;5;8
+Shenzhen Dongfeng Automobile Co., Ltd.;2018;39;9;0,2;0;6,6;0,787879;0;0;0;5;15
+Shenzhen Dongfeng Automobile Co., Ltd.;2019;39;14;0;0;10,5;0,86067;0;0;0;6;6
+Shenzon Skywell Automobile Co., Ltd.;2010;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2011;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2012;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2013;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2014;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2015;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2016;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2017;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2018;10;0;0;0;0;0;0;0;0;0;0
+Shenzon Skywell Automobile Co., Ltd.;2019;10;0;0,5;0,5;7,5;0,766666667;0;0;0;4;2
+Shenzhen Wuzhoulong Motors Co., Ltd.;2010;20;1;0;0;4,333333333;0,718935;0;1;0;6;19
+Shenzhen Wuzhoulong Motors Co., Ltd.;2011;20;7;0;0;6,4;0,91748;0;0;0;10;64
+Shenzhen Wuzhoulong Motors Co., Ltd.;2012;20;17;0;0;0;0;0;0;0;2;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2013;20;19;0;0;4,666666667;0,816327;0;0;0;3;22
+Shenzhen Wuzhoulong Motors Co., Ltd.;2014;20;22;0;0;0;0;0;0;0;0;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2015;20;22;0;0;0;0;0;0;0;0;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2016;20;22;0;0;0;0;0;1;0;0;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2017;20;22;0;0;0;0;0;0;0;0;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2018;20;22;0;0;0;0;0;0;0;0;0
+Shenzhen Wuzhoulong Motors Co., Ltd.;2019;20;22;0;0;0;0;0;0;0;0;0
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2010;23;6;0;0;3;0,444444445;1;0;1;1;7
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2011;23;7;0;0;0;0;0;0;0;0;0
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2012;23;7;0;0;4;0,625;0;0;0;1;7
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2013;23;8;0,666666667;0,5;4,333333333;0,757396;1;0;1;3;11
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2014;23;11;0;0;6,5;0,627219;0;0;0;2;5
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2015;23;13;0;0;6,2;0,799168;0;0;0;5;12
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2016;23;18;0;0;5;0,32;0;0;0;1;2
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2017;23;19;0;0;0;0;0;0;0;2;11
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2018;23;21;0;0;3,5;0,612244898;0;0;0;2;4
+Shijiazhuang Coal Mining Machinery Co., Ltd.;2019;23;23;0;0;4,25;0,380623;0;0;0;4;18
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2011;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2012;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2013;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2014;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2015;21;0;0;0;0;0;0;0;0;0;0
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2016;21;0;0;0;4,333333333;0,591716;0;0;0;3;9
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2017;21;3;0;0;0;0;0;0;0;1;2
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2018;21;4;0;0;1,444444444;0,769231;1;0;2;9;6
+Shijiazhuang Zhongbo Automobile Co., Ltd.;2019;21;13;0;0;0;0;1;0;2;5;6
+Sichuan Bus Manufacturing Co., Ltd.;2010;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2011;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2012;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2013;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2014;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2015;18;0;0;0;0;0;0;1;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2016;18;0;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2017;18;0;0;0;0;0;0;0;0;3;6
+Sichuan Bus Manufacturing Co., Ltd.;2018;18;3;0;0;0;0;0;0;0;0;0
+Sichuan Bus Manufacturing Co., Ltd.;2019;18;3;0,333333333;0;4,333333333;0,887574;2;0;1;3;10
+Sichuan Automobile Industry Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2013;11;0;0;0;7;0,448979592;0;0;0;1;11
+Sichuan Automobile Industry Co., Ltd.;2014;11;1;0;0;0;0;0;1;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2015;11;1;0;0;4,333333333;0,556213;0;0;0;3;20
+Sichuan Automobile Industry Co., Ltd.;2016;11;4;0;0;0;0;0;0;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2017;11;4;0;0;0;0;0;0;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2018;11;4;0;0;0;0;0;1;0;0;0
+Sichuan Automobile Industry Co., Ltd.;2019;11;4;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2010;11;0;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2011;11;0;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2012;11;0;0;0;5,5;0,644628;0;1;0;2;12
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2013;11;2;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2014;11;2;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2015;11;2;0;0;0;0;0;1;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2016;11;2;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2017;11;2;0;0;0;0;0;0;0;0;0
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2018;11;2;0;0;0;0;0;0;0;2;3
+Suzhou Yimao Electric Bus Co., Ltd. (Shangchi Automobile Co., Ltd.);2019;11;4;0;0;0;0;0;0;0;5;0
+Tanghong Special Vehicle Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2013;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2014;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2015;11;0;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2016;11;0;0;0;6,333333333;0,68144;0;0;0;3;6
+Tanghong Special Vehicle Co., Ltd.;2017;11;3;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2018;11;3;0;0;0;0;0;0;0;0;0
+Tanghong Special Vehicle Co., Ltd.;2019;11;3;0;0;0;0;0;0;0;1;0
+Tianjin BYD Automobile Co., Ltd.;2010;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2011;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2012;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2013;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2014;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2015;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2016;41;0;0;0;0;0;0;0;0;0;0
+Tianjin BYD Automobile Co., Ltd.;2017;41;0;0;0;2;0,5625;0;0;0;4;1
+Tianjin BYD Automobile Co., Ltd.;2018;41;4;0;0;0,875;0,775510204;0;0;0;8;8
+Tianjin BYD Automobile Co., Ltd.;2019;41;12;0,083333333;0;5,416666667;0,91503;0;0;0;12;2
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2010;21;15;0,166666667;0;42,66666667;0,924164;1;0;1;6;61
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2011;21;21;0;0;4,222222222;0,779778;0;0;0;9;65
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2012;21;30;0,454545455;0,72;5,272727273;0,929845;0;0;0;11;85
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2013;21;41;0,333333333;0,375;5,833333333;0,919592;0;0;0;12;95
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2014;21;53;0,083333333;0;5,25;0,856639;1;0;1;12;33
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2015;21;65;0;0;4,25;0,304498;0;0;0;4;22
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2016;21;69;0;0;0;0;0;0;0;0;0
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2017;21;69;1;0;2,5;0,56;0;0;0;2;12
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2018;21;71;0;0;0;0;0;0;0;4;5
+Tianjin Qingyuan Electric Vehicle Co., Ltd.;2019;21;75;0;0;0;0,448979592;0;0;0;0;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2011;21;0;0;0;6;0,763889;0;0;0;2;5
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2012;21;2;0;0;10;0,5;0;0;0;1;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2013;21;3;0;0;7;0,634921;0;0;0;3;2
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2014;21;6;0;0;0;0;0;0;0;0;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2015;21;6;0;0;6;0,5;0;0;0;1;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2016;21;7;0;0;0;0;0;0;0;0;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2017;21;7;0;0;0;0;0;0;0;0;0
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2018;21;7;0;0;1,9;0,626039;0;0;0;10;11
+Weichai (Yangzhou) Special Vehicle Co., Ltd.;2019;21;17;0;0;0;0;0;0;0;6;13
+Weichai (Chongqing) Automobile Co., Ltd.;2010;17;0;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2011;17;0;0;0;0;0;0;1;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2012;17;0;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2013;17;0;0;0;7,5;0,755555556;0;0;0;2;7
+Weichai (Chongqing) Automobile Co., Ltd.;2014;17;2;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2015;17;2;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2016;17;2;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2017;17;2;0;0;0;0;0;1;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2018;17;2;0;0;0;0;0;0;0;0;0
+Weichai (Chongqing) Automobile Co., Ltd.;2019;17;2;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2013;11;0;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2014;11;0;0;0;0;0;0;0;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2015;11;0;0;0;0;0;0;1;0;0;0
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2016;11;0;0;0;6;0,611111112;0;0;0;1;2
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2017;11;1;0;0;6;0,611111112;0;0;0;2;2
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2018;11;3;0;0;7,333333333;0,838843;0;0;0;3;1
+Wuhu Baki Automobile Manufacturing Co., Ltd.;2019;11;6;0;0;0;0;0;0;0;0;0
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2010;15;4;0;0;0;0;0;0;0;0;0
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2011;15;4;1;0;3;0;0;0;0;1;1
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2012;15;5;0,6;0,444444444;2,8;0,530612;0;0;0;5;11
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2013;15;10;0;0;3,517241379;0,343906;0;0;0;29;77
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2014;15;39;0,676470588;0,238185255;2,911764706;0,170595;0;0;0;34;113
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2015;15;73;0;0;7,5;0,73777778;0;0;0;2;4
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2016;15;75;0;0;7,166666667;0,814494;0;0;0;6;13
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2017;15;81;0;0;4,363636364;0,803819;0;0;0;11;0
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2018;15;92;0;0;0;0;0;0;0;1;0
+Wuhu CIMC Ruijiang Automobile Co., Ltd.;2019;15;93;0;0;2,764705882;0,858307;0;0;0;17;2
+Wuhan Bus Manufacturing Co., Ltd.;2010;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2011;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2012;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2013;28;0;0;0;0;0;0;1;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2014;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2015;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2016;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2017;28;0;0;0;0;0;0;0;0;0;0
+Wuhan Bus Manufacturing Co., Ltd.;2018;28;0;0;0;1,5;0,666666667;0;0;0;2;1
+Wuhan Bus Manufacturing Co., Ltd.;2019;28;2;0,4;0,5;4,4;0,797521;0;0;0;5;16
+Wuhan Hanfu Special Vehicle Co., Ltd.;2010;25;1;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2011;25;1;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2012;25;1;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2013;25;1;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2014;25;1;0;0;8;0,6875;0;0;0;1;9
+Wuhan Hanfu Special Vehicle Co., Ltd.;2015;25;2;0;0;8;0;0;0;0;1;1
+Wuhan Hanfu Special Vehicle Co., Ltd.;2016;25;3;0;0;7;0,734693878;0;0;0;1;1
+Wuhan Hanfu Special Vehicle Co., Ltd.;2017;25;4;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2018;25;4;0;0;0;0;0;0;0;0;0
+Wuhan Hanfu Special Vehicle Co., Ltd.;2019;25;4;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2011;20;0;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2012;20;0;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2013;20;0;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2014;20;0;0;0;9;0,37037037;0;0;0;1;3
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2015;20;1;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2016;20;1;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2017;20;1;0;0;0;0;0;0;0;0;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2018;20;1;0;0;6;0,666666667;0;0;0;1;0
+Wuhan Municipal Sanitation Machinery Co., Ltd.;2019;20;2;0;0;0;0;2;0;1;2;0
+Xiangyang Tenlong Automobile Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2016;6;0;0;0;0;0;0;0;0;0;0
+Xiangyang Tenlong Automobile Co., Ltd.;2017;6;0;0;0;5;0,56;0;0;0;1;2
+Xiangyang Tenlong Automobile Co., Ltd.;2018;6;1;0;0;6,8;0,721021;0;0;0;10;19
+Xiangyang Tenlong Automobile Co., Ltd.;2019;6;11;0;0;0;0;0;0;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2011;12;0;0;0;0;0;0;1;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2012;12;0;0;0;0;0;0;0;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2013;12;0;0;0;0;0;0;1;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2014;12;0;0;0;0;0;0;0;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2015;12;0;0;0;6;0,611111111;1;0;5;1;3
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2016;12;1;0;0;0;0;0;1;0;0;0
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2017;12;1;0;0;2;0,5;1;0;1;3;7
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2018;12;4;0;0;0;0;1;1;1;1;1
+Xinxiang NENEV Electric Vehicle Co., Ltd.;2019;12;5;0;0;0;0;0;0;0;0;0
+XCMG Construction Machinery Co., Ltd.;2010;29;0;0;0;0;0;0;0;0;0;0
+XCMG Construction Machinery Co., Ltd.;2011;29;0;0;0;0;0;0;0;0;0;0
+XCMG Construction Machinery Co., Ltd.;2012;29;0;0;0;0;0;0;1;0;0;0
+XCMG Construction Machinery Co., Ltd.;2013;29;0;0;0;0;0;0;0;0;0;0
+XCMG Construction Machinery Co., Ltd.;2014;29;0;0;0;0;0;0;1;0;0;0
+XCMG Construction Machinery Co., Ltd.;2015;29;0;0;0;5;0,88;0;1;0;3;2
+XCMG Construction Machinery Co., Ltd.;2016;29;3;0;0;0;0;0;0;0;0;0
+XCMG Construction Machinery Co., Ltd.;2017;29;3;0;0;0;0;0;1;0;0;0
+XCMG Construction Machinery Co., Ltd.;2018;29;3;0;0;6;0,152777778;1;0;6;2;0
+XCMG Construction Machinery Co., Ltd.;2019;29;5;0;0;8;0,650391;1;1;6;4;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2010;7;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2011;7;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2012;7;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2013;7;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2014;7;0;0;0;0;0;0;1;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2015;7;0;0;0;0;0;0;1;0;0;0
+Xuzhou XCMG Environmental Technology Co., Ltd.;2016;7;0;0;0;7,363636364;0,785551;0;0;0;11;37
+Xuzhou XCMG Environmental Technology Co., Ltd.;2017;7;11;0,029411765;0;1,852941176;0,73419;0;1;0;34;58
+Xuzhou XCMG Environmental Technology Co., Ltd.;2018;7;45;0,031746032;0,5;0,396825397;0,8608;1;1;2;63;71
+Xuzhou XCMG Environmental Technology Co., Ltd.;2019;7;108;0;0;0;0;0;1;0;35;39
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2010;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2011;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2012;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2013;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2014;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2015;11;0;0;0;0;0;0;0;0;0;0
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2016;11;0;0;0;5,111111111;0,864839;0;0;0;9;10
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2017;11;9;0;0;1,2;0,5;0;0;0;5;2
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2018;11;14;0;0;0,571428571;0,375;0;0;0;7;2
+Xuzhou XCMG Automobile Manufacturing Co., Ltd.;2019;11;21;0;0;1;0,5;0;0;0;6;4
+Yantai Haide Special Vehicle Co., Ltd.;2010;30;0;0;0;2;0,625;0;0;0;2;11
+Yantai Haide Special Vehicle Co., Ltd.;2011;30;2;0;0;6;0;0;0;0;1;1
+Yantai Haide Special Vehicle Co., Ltd.;2012;30;3;0;0;7,8;0,666666667;0;0;0;5;20
+Yantai Haide Special Vehicle Co., Ltd.;2013;30;8;0;0;0;0;0;0;0;0;0
+Yantai Haide Special Vehicle Co., Ltd.;2014;30;8;0;0;7;0;0;0;0;1;3
+Yantai Haide Special Vehicle Co., Ltd.;2015;30;9;0;0;0;0;0;0;0;0;0
+Yantai Haide Special Vehicle Co., Ltd.;2016;30;9;0;0;3,5;0,743857;0;0;0;14;20
+Yantai Haide Special Vehicle Co., Ltd.;2017;30;23;0;0;0;0;0;0;0;0;0
+Yantai Haide Special Vehicle Co., Ltd.;2018;30;23;0;0;2,285714286;0,671875;0;0;0;7;7
+Yantai Haide Special Vehicle Co., Ltd.;2019;30;30;0,04;0;7,4;0,825069394;1;0;1;25;35
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2010;18;2;0;0;8;0;0;0;0;1;13
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2011;18;3;0;0;5;0,667755;1;0;2;7;28
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2012;18;10;0;0;10,5;0,090703;1;0;2;2;10
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2013;18;12;0,5;0;6,5;0,733728;2;0;1;2;4
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2014;18;14;0,071428571;0;6,928571429;0,851738;0;0;0;14;34
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2015;18;28;0;0;9,6;0,796007;1;0;2;5;36
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2016;18;33;0;0;9;0,685871;0;0;0;3;1
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2017;18;36;0;0;3,833333333;0,726503;1;0;1;30;461
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2018;18;66;0;0;0,352941176;0,5;0;0;0;17;521
+Yantai Jereh Petroleum Equipment & Technologies Co., Ltd.;2019;18;83;0,142857143;0,448979592;1,448979592;0,883952;3;1;1;49;2107
+Yantai Shuchi Bus Co., Ltd.;2010;34;0;0;0;0;0;0;0;0;0;0
+Yantai Shuchi Bus Co., Ltd.;2011;34;0;0;0;3;0,6944444;0;1;0;4;21
+Yantai Shuchi Bus Co., Ltd.;2012;34;4;0;0;3;0;0;0;0;1;1
+Yantai Shuchi Bus Co., Ltd.;2013;34;5;0;0;0;0;0;0;0;0;0
+Yantai Shuchi Bus Co., Ltd.;2014;34;5;0;0;6;0;0;0;0;1;0
+Yantai Shuchi Bus Co., Ltd.;2015;34;6;0;0;0;0;0;0;0;0;0
+Yantai Shuchi Bus Co., Ltd.;2016;34;6;0;0;0;0;0;0;0;0;0
+Yantai Shuchi Bus Co., Ltd.;2017;34;6;0;0;5;0;0;0;0;1;6
+Yantai Shuchi Bus Co., Ltd.;2018;34;7;0;0;2,333333333;0,612244898;0;1;0;3;0
+Yantai Shuchi Bus Co., Ltd.;2019;34;10;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2015;9;0;0;0;5,333333333;0,790039;0;1;0;12;68
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2016;9;12;0;0;7,909090909;0,85136742;0;0;0;11;40
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2017;9;23;0;0;2,476190476;0,70932;0;0;0;21;33
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2018;9;44;0;0;0,142857143;0,5;0;0;0;14;9
+Yangzhou Jinwei Environmental Technology Co., Ltd.;2019;9;58;0;0;0;0;0;1;0;3;5
+Yangzhou Sanyuan Machinery Co., Ltd.;2010;23;2;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2011;23;2;0;0;5;0,72;0;0;0;1;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2012;23;3;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2013;23;3;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2014;23;3;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2015;23;3;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2016;23;3;0;0;0;0;0;0;0;1;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2017;23;4;0;0;0;0;0;0;0;0;0
+Yangzhou Sanyuan Machinery Co., Ltd.;2018;23;4;0;0;0;0;0;1;0;14;18
+Yangzhou Sanyuan Machinery Co., Ltd.;2019;23;18;0;0;0;0;0;0;0;1;1
+Yangzhou Yaxing Motor Coach Co., Ltd.;2010;24;0;0;0;0;0;0;0;0;0;0
+Yangzhou Yaxing Motor Coach Co., Ltd.;2011;24;0;0,25;0;4,5;0,845679;1;1;1;4;19
+Yangzhou Yaxing Motor Coach Co., Ltd.;2012;24;4;0;0;5;0;0;0;0;1;1
+Yangzhou Yaxing Motor Coach Co., Ltd.;2013;24;5;0,5;0;5;0,68;0;0;0;2;36
+Yangzhou Yaxing Motor Coach Co., Ltd.;2014;24;7;0;0;5;0,56;0;0;0;1;4
+Yangzhou Yaxing Motor Coach Co., Ltd.;2015;24;8;0;0;0;0;0;0;0;0;0
+Yangzhou Yaxing Motor Coach Co., Ltd.;2016;24;8;0;0;0;0;0;0;0;0;0
+Yangzhou Yaxing Motor Coach Co., Ltd.;2017;24;8;0;0;8;0,5625;0;0;0;1;7
+Yangzhou Yaxing Motor Coach Co., Ltd.;2018;24;9;0;0;0;0;0;0;0;0;0
+Yangzhou Yaxing Motor Coach Co., Ltd.;2019;24;9;0,4;0;1,8;0,790123457;0;0;0;5;6
+Yangtze Automobile Group Co., Ltd.;2010;18;0;0;0;0;0;0;1;0;0;0
+Yangtze Automobile Group Co., Ltd.;2011;18;0;0;0;0;0;0;1;0;0;0
+Yangtze Automobile Group Co., Ltd.;2012;18;0;0;0;0;0;0;1;0;0;0
+Yangtze Automobile Group Co., Ltd.;2013;18;0;0;0;0;0;0;0;0;0;0
+Yangtze Automobile Group Co., Ltd.;2014;18;0;0;0;0;0;0;1;0;0;0
+Yangtze Automobile Group Co., Ltd.;2015;18;0;0;0;0;0;0;1;0;0;0
+Yangtze Automobile Group Co., Ltd.;2016;18;0;0;0;6;0,6666667;1;1;5;1;8
+Yangtze Automobile Group Co., Ltd.;2017;18;1;0,166666667;0;5,666666667;0,859862;1;0;5;6;18
+Yangtze Automobile Group Co., Ltd.;2018;18;7;0;0;0;0;0;0;0;0;0
+Yangtze Automobile Group Co., Ltd.;2019;18;7;0;0;0;0;0;0;0;1;3
+FAW (Sichuan) Special Vehicle Co., Ltd.;2010;32;0;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2011;32;0;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2012;32;0;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2013;32;0;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2014;32;0;0;0;8;0,21875;0;0;0;1;3
+FAW (Sichuan) Special Vehicle Co., Ltd.;2015;32;1;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2016;32;1;0;0;6;0,791666667;0;0;0;2;1
+FAW (Sichuan) Special Vehicle Co., Ltd.;2017;32;3;0;0;0;0;0;0;0;0;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2018;32;3;0;0;0;0;0;0;0;2;0
+FAW (Sichuan) Special Vehicle Co., Ltd.;2019;32;5;0;0;0;0;0;0;0;1;0
+FAW-Volkswagen Automotive Co., Ltd.;2010;31;1;0;0;6;0,66666667;1;0;2;1;2
+FAW-Volkswagen Automotive Co., Ltd.;2011;31;2;0;0;0;0;0;0;0;0;0
+FAW-Volkswagen Automotive Co., Ltd.;2012;31;2;0;0;0;0;0;0;0;0;0
+FAW-Volkswagen Automotive Co., Ltd.;2013;31;2;1;0;3;0,444444445;0;0;0;1;4
+FAW-Volkswagen Automotive Co., Ltd.;2014;31;3;0,5;0;6,5;0,698225;0;0;0;2;11
+FAW-Volkswagen Automotive Co., Ltd.;2015;31;5;0;0;3,666666667;0,743801653;1;0;3;3;7
+FAW-Volkswagen Automotive Co., Ltd.;2016;31;8;0;0;4,222222222;0,817175;0;0;0;9;30
+FAW-Volkswagen Automotive Co., Ltd.;2017;31;17;0,382352941;0,579881657;2,323529412;0,926454;0;0;0;34;51
+FAW-Volkswagen Automotive Co., Ltd.;2018;31;51;0,117021277;0,545454545;1,138297872;0,917809;3;0;1;94;137
+FAW-Volkswagen Automotive Co., Ltd.;2019;31;145;0,130434783;0,277777778;2,586956522;0,957277;1;1;2;46;91
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2010;25;0;0;0;0;0;0;0;0;0;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2011;25;0;0;0;6;0;0;0;0;1;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2012;25;1;0;0;3;0,444444445;0;0;0;1;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2013;25;2;0;0;0;0;0;0;0;0;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2014;25;2;1;0;8;0,5625;0;0;0;1;16
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2015;25;3;0;0;0;0;0;0;0;0;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2016;25;3;1,5;0;5,5;0,314049587;0;0;0;2;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2017;25;5;1;0;7;0,612244898;0;0;0;1;1
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2018;25;6;0;0;0;0;0;0;0;0;0
+FAW Hongta Yunnan Automobile Manufacturing Co., Ltd.;2019;25;6;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2010;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2011;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2012;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2013;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2014;8;0;0;0;0;0;0;1;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2015;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2016;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2017;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2018;8;0;0;0;0;0;0;0;0;0;0
+Yibin Cowin Automobile Co., Ltd.;2019;8;0;0,029411765;0;6,264705882;0,939276;0;1;0;34;60
+Yutong Bus Co., Ltd.;2010;25;9;1;0;4;0,375;0;0;0;1;1
+Yutong Bus Co., Ltd.;2011;25;10;0,055555556;0;6,277777778;0,895449918;0;0;0;18;128
+Yutong Bus Co., Ltd.;2012;25;28;0,05;0;6,05;0,927669;0;1;0;20;121
+Yutong Bus Co., Ltd.;2013;25;48;0,08;0,625;6,3;0,948007055;0;0;0;50;290
+Yutong Bus Co., Ltd.;2014;25;98;0,263888889;0,493074792;6,305555556;0,944594;0;1;0;72;370
+Yutong Bus Co., Ltd.;2015;25;170;0,131578947;0,755555556;6,315789474;0,953299;0;0;0;114;575
+Yutong Bus Co., Ltd.;2016;25;284;0,062068966;0,37037037;4,813793103;0,956942;0;1;0;145;584
+Yutong Bus Co., Ltd.;2017;25;429;0,073394495;0,609375;3,513761468;0,951909;0;1;0;436;918
+Yutong Bus Co., Ltd.;2018;25;865;0,079452055;0,689655172;4,402739726;0,955256038;0;1;0;365;407
+Yutong Bus Co., Ltd.;2019;25;1230;0,183098592;0;7,049295775;0,940366;2;0;1;142;136
+Yudo New Energy Automobile Co., Ltd.;2010;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2011;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2012;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2013;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2014;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2015;7;0;0;0;0;0;0;0;0;0;0
+Yudo New Energy Automobile Co., Ltd.;2016;7;0;0,1;0;5,1;0,95136486;0;0;0;40;173
+Yudo New Energy Automobile Co., Ltd.;2017;7;40;0;0;5,666666667;0,911873;0;0;0;24;70
+Yudo New Energy Automobile Co., Ltd.;2018;7;64;0,121212121;0,625;7,060606061;0,950395;0;0;0;33;129
+Yudo New Energy Automobile Co., Ltd.;2019;7;97;0,051282051;0,5;6,564102564;0,941132;0;1;0;39;58
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2010;22;0;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2011;22;0;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2012;22;0;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2013;22;0;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2014;22;0;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2015;22;0;0;0;5,833333333;0,889796;0;0;0;6;5
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2016;22;6;0;0;10,33333333;0,455775;0;0;0;3;2
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2017;22;9;0;0;0;0;0;0;0;2;3
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2018;22;11;0;0;0;0;0;0;0;0;0
+Yunnan Aerospace Shenzhou Automobile Co., Ltd.;2019;22;11;0;0;3,5;0,622449;0;0;0;4;0
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2010;21;0;0;0;0;0;0;0;0;0;0
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2011;21;0;0,111111111;0;4,444444444;0,87;0;1;0;9;19
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2012;21;9;0;0;0;0;0;0;0;0;0
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2013;21;9;0;0;5,333333333;0,828125;0;0;0;3;1
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2014;21;12;0;0;8;0,559028;0;0;0;3;2
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2015;21;15;0;0;7;0,765306;0;0;0;2;6
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2016;21;17;0;0;7;0,612244898;0;0;0;1;0
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2017;21;18;0;0;0;0;0;0;0;1;1
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2018;21;19;0;0;0;0;0;0;0;0;0
+Zhangjiagang Jiangnan Automobile Manufacturing Co., Ltd.;2019;21;19;0;0;0;0;0;0;0;0;0
+Great Wall Motor Company Limited;2010;21;10;0,277777778;0,72;5,555555556;0,9234;0;0;0;18;93
+Great Wall Motor Company Limited;2011;21;28;0,177777778;0,6875;5,666666667;0,95064975;0;0;0;45;205
+Great Wall Motor Company Limited;2012;21;73;0,058823529;0,84;5,405882353;0,943498;0;1;0;170;769
+Great Wall Motor Company Limited;2013;21;243;0,105571848;0,728395;5,683284457;0,6100051;0;0;0;341;1374
+Great Wall Motor Company Limited;2014;21;584;0,08908046;0,701353;5,916666667;0,964040174;0;1;0;348;1523
+Great Wall Motor Company Limited;2015;21;932;0,049056604;0,674556213;6,369811321;0,953257;0;0;0;265;645
+Great Wall Motor Company Limited;2016;21;1197;0,06918239;0,657024793;5,858490566;0,959542395;3;1;1;318;1085
+Great Wall Motor Company Limited;2017;21;1515;0,053030303;0,469387755;6,549242424;0,965693586;0;0;0;264;712
+Great Wall Motor Company Limited;2018;21;1779;0,068047337;0,548204159;6,455621302;0,955424;0;1;0;338;400
+Great Wall Motor Company Limited;2019;21;2117;0,083573487;0,356718193;6,982708934;0,95616043;0;1;0;347;334
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2010;22;0;0;0;0;0;0;0;0;0;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2011;22;0;0;0;0;0;0;0;0;0;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2012;22;0;0;0;0;0;0;0;0;0;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2013;22;0;0;0;0;0;0;0;0;0;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2014;22;0;0;0;6;0,2777778;0;0;0;1;2
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2015;22;1;0;0;7;0,244898;0;1;0;1;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2016;22;2;0;0;7;0,244897959;0;1;0;1;1
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2017;22;3;0;0;0;0;0;0;0;0;0
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2018;22;3;0;0;7;0,571428571;1;0;1;1;1
+Changsha Meihua Automobile Manufacturing Co., Ltd.;2019;22;4;0;0;0;0;0;0;0;3;0
+Changsha Pro Environment Equipment Co., Ltd.;2010;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2011;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2012;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2013;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2014;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2015;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2016;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2017;4;0;0;0;0;0;0;0;0;0;0
+Changsha Pro Environment Equipment Co., Ltd.;2018;4;0;0,5;0;30;0,575556;0;0;0;2;0
+Changsha Pro Environment Equipment Co., Ltd.;2019;4;2;0;0;3,916666667;0,833861;0;0;0;12;1
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2010;10;0;0;0;0;0;0;0;0;0;0
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2011;10;0;6,5;0,639053254;116,5;0,888099;0;0;0;2;9
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2012;10;2;0,085106383;0,625;6,106382979;0,9122364;0;0;0;47;167
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2013;10;49;2,5;0,72;6,5;0,781065089;1;0;2;2;11
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2014;10;51;3;0,777777778;6;0,736111111;1;0;2;2;5
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2015;10;53;0;0;0;0,871344138;0;0;0;0;0
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2016;10;53;0;0;5;0,32;0;0;0;1;1
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2017;10;54;0;0;6,75;0,758848;0;1;0;20;40
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2018;10;74;0,1;0,666666667;6,8;0,851788;0;1;0;30;90
+Changsha Zoomlion Environmental Industry Co., Ltd. (Changsha Zoomlion Sanitation Machinery Co., Ltd.);2019;10;104;0,052631579;0,5;8,973684211;0,843147;0;1;0;38;79
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2010;23;1;0;0;0;0;0;0;0;0;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2011;23;1;0;0;0;0;0;0;0;0;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2012;23;1;0;0;5;0;0;0;0;1;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2013;23;2;0;0;0;0;0;0;0;0;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2014;23;2;0;0;0;0;0;0;0;0;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2015;23;2;0;0;0;0;0;0;0;0;0
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2016;23;2;0;0;9;0,635802;0;0;0;4;23
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2017;23;6;0;0;0;0;0;0;0;1;1
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2018;23;7;0;0;0;0;0;0;0;2;4
+Zhejiang Baocheng Machinery Technology Co., Ltd.;2019;23;9;0;0;0;0;0;1;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2010;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2011;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2012;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2013;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2014;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2015;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2016;27;0;0;0;0;0;0;0;0;0;0
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2017;27;0;0;0;1;0,40625;1;0;2;8;15
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2018;27;8;0;0;2,142857143;0,857777778;1;0;2;14;16
+Zhejiang Feidie Automobile Manufacturing Co., Ltd.;2019;27;22;0,025;0;3,15;0,932099;1;0;2;40;45
+Zhejiang Jiao Automobile Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2016;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2017;6;0;0;0;0;0;0;0;0;0;0
+Zhejiang Jiao Automobile Co., Ltd.;2018;6;0;0;0;3,5;0,734693878;0;0;0;2;3
+Zhejiang Jiao Automobile Co., Ltd.;2019;6;2;0;0;1,428571429;0,58;0;0;0;7;10
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2010;38;0;0;0;0;0;0;0;0;0;0
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2011;38;0;0;0;0;0;0;1;0;0;0
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2012;38;0;0,666666667;0;12,66666667;0,738227;0;0;0;3;13
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2013;38;3;0;0;0;0;0;0;0;2;4
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2014;38;5;0;0;0;0;0;0;0;0;0
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2015;38;5;0;0;7;0,704082;0;0;0;2;0
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2016;38;7;0;0;7,142857143;0,8618;0;0;0;14;17
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2017;38;21;0;0;2,571428571;0,376543;0;0;0;7;15
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2018;38;28;0,130434783;0,666666667;2,565217391;0,866992;1;0;1;23;58
+Zhejiang CRRC Electric Vehicle Co., Ltd. (Zhejiang Nanche Electric Vehicle Co., Ltd.);2019;38;51;0,111111111;0;4,666666667;0,922902;0;0;0;9;6
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2011;9;0;0;0;0;0;0;1;0;0;0
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2014;9;0;0;0;0;0;0;0;0;0;0
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2015;9;0;0,5;0;6;0,829861;0;0;0;8;32
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2016;9;8;0;0;5,75;0,869565;0;0;0;4;7
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2017;9;12;0;0;0;0;0;0;0;2;19
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2018;9;14;0;0;5;0,8;0;1;0;1;1
+Zhengzhou Bick New Energy Automobile Co., Ltd.;2019;9;15;0,166666667;0;3;0,666666667;0;1;0;6;20
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2010;20;0;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2011;20;0;0;0;6;0,777777778;0;0;0;1;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2012;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2013;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2014;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2015;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2016;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2017;20;1;0;0;0;0;0;0;0;0;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2018;20;1;0;0;0;0;0;0;0;1;0
+Zhengzhou Hongda Automobile Industry Co., Ltd.;2019;20;2;0;0;0;0;0;0;0;1;1
+Zhengzhou Nissan Automobile Co., Ltd.;2010;29;1;0;0;4,285714286;0,693333334;0;0;0;7;10
+Zhengzhou Nissan Automobile Co., Ltd.;2011;29;8;0;0;3;0,740740741;0;0;0;3;7
+Zhengzhou Nissan Automobile Co., Ltd.;2012;29;11;0,444444444;0,375;5;0,870123;0;0;0;9;16
+Zhengzhou Nissan Automobile Co., Ltd.;2013;29;20;0,2;0;4,2;0,829932;0;0;0;5;18
+Zhengzhou Nissan Automobile Co., Ltd.;2014;29;25;0,166666667;0,5;6,25;0,90915556;0;0;0;12;30
+Zhengzhou Nissan Automobile Co., Ltd.;2015;29;37;0,166666667;0,5;6,833333333;0,941999;0;1;0;12;30
+Zhengzhou Nissan Automobile Co., Ltd.;2016;29;49;0;0;5,181818182;0,903663;0;0;0;11;28
+Zhengzhou Nissan Automobile Co., Ltd.;2017;29;60;0,333333333;0,375;4,5;0,877915;0;0;0;12;40
+Zhengzhou Nissan Automobile Co., Ltd.;2018;29;72;0,166666667;0,444444444;2;0,919753;0;0;0;18;26
+Zhengzhou Nissan Automobile Co., Ltd.;2019;29;90;0,038461538;0;5,076923077;0,948462;0;0;0;26;22
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2010;21;3;0;0;9;0,518518519;0;1;0;1;7
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2011;21;4;0;0;6;0,611111111;0;0;0;2;2
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2012;21;6;0,166666667;0;5;0,788888889;0;0;0;6;19
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2013;21;12;0;0;6,166666667;0,765522;0;0;0;6;19
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2014;21;18;0;0;6;0,5;0;0;0;1;5
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2015;21;19;0,142857143;0;6,857142857;0,760417;0;0;0;7;23
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2016;21;26;0;0;8;0,539062;0;0;0;2;0
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2017;21;28;0;0;1,571428571;0,561983471;0;0;0;7;5
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2018;21;35;0,051282051;0,5;3,564102564;0,914963;0;1;0;39;35
+Zhengzhou Yutong Heavy Industries Co., Ltd.;2019;21;74;0,068965517;0;4,137931034;0,898611;1;0;1;29;12
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2010;15;6;0,333333333;0;6;0,820988;0;0;0;3;35
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2011;15;9;0,636363636;0,448979592;4,818181818;0,93058;0;0;0;11;110
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2012;15;20;0,25;0,444444444;6,25;0,8234667;0;0;0;12;143
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2013;15;32;0,105263158;0;6,578947368;0,911744;0;0;0;19;97
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2014;15;51;0,105263158;0,5;5,684210526;0,912037;0;0;0;19;63
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2015;15;70;0,128205128;0,64;5,666666667;0,938473823;1;0;2;39;163
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2016;15;109;0,066666667;0;6,333333333;0,929418283;0;0;0;15;15
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2017;15;124;0,12;0,5;6,02;0,951424;1;0;1;50;82
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2018;15;174;0,211538462;0,644628099;5,384615385;0,950179;1;1;2;52;49
+CRRC Times Electric Vehicle Co., Ltd. (Hunan CRRC Times Electric Vehicle Co., Ltd.);2019;15;226;0,068493151;0,72;5,164383562;0,925708;0;1;0;73;27
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2010;15;2;0;0;0;0;0;0;0;0;0
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2011;15;2;0;0;0;0;0;0;0;0;0
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2012;15;2;0;0;3,5;0,571428571;0;0;0;2;5
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2013;15;4;0,181818182;0,5;5,363636364;0,921;0;0;0;11;19
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2014;15;15;0,2;0;6;0,893333333;0;0;0;5;11
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2015;15;20;0;0;4,666666667;0,877551;0;0;0;6;7
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2016;15;26;0,2;0;5;0,8576;0;0;0;5;17
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2017;15;31;0;0;5;0,8;0;0;0;3;6
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2018;15;34;0;0;10,5;0,875283;0;0;0;4;8
+CNHTC Chengdu Wangpai Commercial Vehicle Co., Ltd.;2019;15;38;0;0;0;0;0;0;0;8;4
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2010;12;0;0;0;0;0;0;0;0;0;0
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2011;12;0;0;0;0;0;0;0;0;0;0
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2012;12;0;0;0;4;0,375;0;0;0;1;3
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2013;12;1;0;0;6;0,277777778;0;0;0;1;0
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2014;12;2;0;0;0;0;0;0;0;0;0
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2015;12;2;0;0;6;0,888888889;0;0;0;2;6
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2016;12;4;0;0;6,333333333;0,803324;0;0;0;3;15
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2017;12;7;0,166666667;0;4;0,899306;0;0;0;6;8
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2018;12;13;0;0;7,5;0,435555556;0;0;0;2;9
+CNHTC Group Fujian Haixi Automobile Co., Ltd.;2019;12;15;0;0;0;0;0;0;0;0;0
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2010;33;0;0;0;0;0;0;0;0;0;0
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2011;33;0;0;0;7;0,367347;0;0;0;2;15
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2012;33;2;0,333333333;0;4,833333333;0,487515;0;0;0;6;22
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2013;33;8;0,025;0;6,2;0,890739;0;0;0;40;51
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2014;33;48;0;0;6,5625;0,860952;0;0;0;16;29
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2015;33;64;0;0;5,84;0,905048;0;0;0;25;24
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2016;33;89;0;0;6,6;0,906079;0;1;0;25;24
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2017;33;114;0;0;0;0;0;0;0;7;5
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2018;33;121;0;0;0,454545455;0;0;0;0;11;8
+CNHTC Group Liuzhou Yunli Special Vehicle Co., Ltd.;2019;33;132;0;0;0;0;0;0;0;3;2
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2010;9;0;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2011;9;0;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2012;9;0;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2013;9;0;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2014;9;0;0;0;5,75;0,816635;0;0;0;4;6
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2015;9;4;0;0;5;0,871111111;0;0;0;6;7
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2016;9;10;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2017;9;10;0;0;0;0;0;0;0;0;0
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2018;9;10;0;0;0;0;1;0;1;2;2
+Zhongkedongli (Fujian) New Energy Vehicle Co., Ltd.;2019;9;12;0;0;0;0;0;0;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2010;23;56;0,214285714;0,611111111;0;0;1;1;1;28;259
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2011;23;84;0,105263158;0,66;0;0;1;1;1;95;621
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2012;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2013;23;179;0;0;0;0;0;0;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2014;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2015;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2016;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2017;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2018;23;179;0;0;0;0;0;1;0;0;0
+Zoomlion Co., Ltd. (Changsha Zoomlion Heavy Industry Science & Technology Development Co., Ltd.);2019;23;179;0;0;0;0;0;1;0;0;0
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2010;21;3;0;0;6;0,611111112;0;0;0;1;5
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2011;21;4;0;0;0;0;0;0;0;0;0
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2012;21;4;0;0;9,333333333;0,788265;0;0;0;3;10
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2013;21;7;0;0;7,333333333;0,859504;0;0;0;3;17
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2014;21;10;0;0;10;0;0;0;0;1;11
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2015;21;11;0;0;8;0,5625;0;0;0;1;3
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2016;21;12;0;0;7;0;0;0;0;1;4
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2017;21;13;0;0;0;0;0;0;0;0;0
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2018;21;13;0;0;7,833333333;0,867361;0;1;0;6;4
+China Automotive Commercial Vehicle Co., Ltd. (Hangzhou);2019;21;19;0;0;10;0,82;0;0;0;1;0
+Zhongtong Bus Holding Co., Ltd.;2010;28;17;0;0;6,25;0,912;0;0;0;4;10
+Zhongtong Bus Holding Co., Ltd.;2011;28;21;0,166666667;0;6,333333333;0,84626;0;1;0;6;13
+Zhongtong Bus Holding Co., Ltd.;2012;28;27;0,222222222;0,5;5,666666667;0,862745;0;0;0;9;26
+Zhongtong Bus Holding Co., Ltd.;2013;28;36;0,2;0;6,8;0,929066;0;0;0;5;28
+Zhongtong Bus Holding Co., Ltd.;2014;28;41;0,111111111;0;6,166666667;0,937099;0;0;0;18;63
+Zhongtong Bus Holding Co., Ltd.;2015;28;59;0,333333333;0;6;0,909336;0;0;0;12;92
+Zhongtong Bus Holding Co., Ltd.;2016;28;71;0,272727273;0;4,545454545;0,8936;2;0;1;11;33
+Zhongtong Bus Holding Co., Ltd.;2017;28;82;0,090909091;0;2,636363636;0,880499;0;1;0;22;85
+Zhongtong Bus Holding Co., Ltd.;2018;28;104;0,2;0;2,933333333;0,900826;0;1;0;15;31
+Zhongtong Bus Holding Co., Ltd.;2019;28;119;0,04;0;4,24;0,87985;2;0;1;25;81
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2010;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2011;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2012;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2013;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2014;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2015;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2016;6;0;0;0;0;0;0;0;0;0;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2017;6;0;0;0;8;0;0;0;0;1;0
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2018;6;1;0;0;5;0,839184;0;0;0;7;14
+Zhongtong New Energy Vehicle Co., Ltd. (Liaocheng Zhongtong New Energy Vehicle Equipment Co., Ltd.);2019;6;8;0;0;7,25;0,661118;0;0;0;4;4
+ZTE Intelligent Vehicle Co., Ltd.;2010;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2011;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2012;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2013;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2014;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2015;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2016;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2017;6;0;0;0;0;0;0;0;0;0;0
+ZTE Intelligent Vehicle Co., Ltd.;2018;6;0;0,333333333;0;8,333333333;0,4032;0;0;0;3;3
+ZTE Intelligent Vehicle Co., Ltd.;2019;6;3;0,5;0;3,5;0,734693878;0;0;0;2;4
+Zhongyuan Special Vehicle Co., Ltd.;2010;18;4;0;0;8;0,9175;0;0;0;5;10
+Zhongyuan Special Vehicle Co., Ltd.;2011;18;9;0;0;9;0,875171;0;1;0;3;8
+Zhongyuan Special Vehicle Co., Ltd.;2012;18;12;0,5;0,5;6;0,815972;0;0;0;4;10
+Zhongyuan Special Vehicle Co., Ltd.;2013;18;16;0;0;5,5;0,512397;0;0;0;2;3
+Zhongyuan Special Vehicle Co., Ltd.;2014;18;18;0,5;0;7;0,82398;0;0;0;4;7
+Zhongyuan Special Vehicle Co., Ltd.;2015;18;22;0,5;0;6,5;0,686391;0;0;0;2;2
+Zhongyuan Special Vehicle Co., Ltd.;2016;18;24;0;0;7,75;0,651405;0;0;0;4;5
+Zhongyuan Special Vehicle Co., Ltd.;2017;18;28;0;0;0;0;0;0;0;1;8
+Zhongyuan Special Vehicle Co., Ltd.;2018;18;29;0;0;0;0;0;0;0;2;0
+Zhongyuan Special Vehicle Co., Ltd.;2019;18;31;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2010;17;0;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2011;17;0;0;0;0;0;0;1;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2012;17;0;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2013;17;0;0;0;8;0,791666667;0;0;0;3;8
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2014;17;3;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2015;17;3;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2016;17;3;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2017;17;3;0;0;0;0;0;1;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2018;17;3;0;0;0;0;0;0;0;0;0
+CNHTC (Chongqing) Light Duty Vehicle Co., Ltd. [Weichai (Chongqing) Automobile Co., Ltd.];2019;17;3;0;0;0;0;0;0;0;0;0
+Chongqing Dima Industry Co., Ltd.;2010;14;0;0;0;6;0,654321;0;0;0;3;12
+Chongqing Dima Industry Co., Ltd.;2011;14;3;0;0;0;0;0;0;0;0;0
+Chongqing Dima Industry Co., Ltd.;2012;14;3;0,25;0,5;7,75;0,799688;0;0;0;8;39
+Chongqing Dima Industry Co., Ltd.;2013;14;11;0;0;4;0,625;0;0;0;1;6
+Chongqing Dima Industry Co., Ltd.;2014;14;12;0;0;5;0;0;0;0;1;2
+Chongqing Dima Industry Co., Ltd.;2015;14;13;0;0;0;0;0;0;0;0;0
+Chongqing Dima Industry Co., Ltd.;2016;14;13;0;0;4,75;0,808864;0;0;0;4;9
+Chongqing Dima Industry Co., Ltd.;2017;14;17;0;0;2,25;0,518518519;0;1;0;4;5
+Chongqing Dima Industry Co., Ltd.;2018;14;21;0;0;0;0;0;0;0;3;4
+Chongqing Dima Industry Co., Ltd.;2019;14;24;0;0;0;0;0;0;0;2;0
+Chongqing Hengtong Bus Co., Ltd.;2010;19;1;0;0;5;0,72;0;0;0;1;4
+Chongqing Hengtong Bus Co., Ltd.;2011;19;2;1;0;5;0,72;0;0;0;1;2
+Chongqing Hengtong Bus Co., Ltd.;2012;19;3;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2013;19;3;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2014;19;3;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2015;19;3;0;0;4,833333333;0,713436;0;0;0;6;15
+Chongqing Hengtong Bus Co., Ltd.;2016;19;9;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2017;19;9;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2018;19;9;0;0;0;0;0;0;0;0;0
+Chongqing Hengtong Bus Co., Ltd.;2019;19;9;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2010;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2011;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2012;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2013;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2014;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2015;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2016;10;0;0;0;0;0;0;0;0;0;0
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2017;10;0;0;0;8;0;0;0;0;1;4
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2018;10;1;0;0;5,571428571;0,72799474;0;1;0;35;17
+Chongqing Jinkang New Energy Vehicle Co., Ltd.;2019;10;36;0,055555556;0;5,5;0,875013;0;0;0;18;10
+Chongqing Carry Special Vehicle Co., Ltd.;2010;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2011;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2012;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2013;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2014;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2015;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2016;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2017;29;0;0;0;0;0;0;0;0;0;0
+Chongqing Carry Special Vehicle Co., Ltd.;2018;29;0;0;0;0,5;0;1;0;2;2;5
+Chongqing Carry Special Vehicle Co., Ltd.;2019;29;2;0;0;0;0;0;0;0;0;0
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2010;13;0;0;0;0;0;0;0;0;0;0
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2011;13;0;0;0;2;0,5;0;0;0;1;1
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2012;13;1;0;0;5,2;0,860947;0;0;0;5;5
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2013;13;6;0;0;6;0,836806;0;0;0;4;7
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2014;13;10;0;0;5,833333333;0,884898;0;0;0;6;9
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2015;13;16;0;0;5,444444444;0,902124;0;0;0;9;29
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2016;13;25;0;0;6;0,777777778;0;0;0;1;3
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2017;13;26;0;0;0;0;0;0;0;0;0
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2018;13;26;0;0;0;0;0;0;0;0;0
+Chongqing Wuzhoulong New Energy Vehicle Co., Ltd.;2019;13;26;0;0;0;0;0;0;0;0;0
+Chongqing Changan Automobile Co., Ltd.;2010;26;347;0,054901961;0,683673469;4,231372549;0,96418;5;0;1;255;1107
+Chongqing Changan Automobile Co., Ltd.;2011;26;602;0,120689655;0,792517007;4,505747126;0,96222;11;1;1;348;1408
+Chongqing Changan Automobile Co., Ltd.;2012;26;950;0,095081967;0,713436;5,219672131;0,962973;5;1;1;305;949
+Chongqing Changan Automobile Co., Ltd.;2013;26;1255;0,166666667;0,495868;6,186868687;0,958579;3;0;1;198;832
+Chongqing Changan Automobile Co., Ltd.;2014;26;1453;0,184210526;0,437551;6,515789474;0,966977;5;1;1;190;917
+Chongqing Changan Automobile Co., Ltd.;2015;26;1643;0,177083333;0,626297578;6,244791667;0,968820973;2;1;1;192;757
+Chongqing Changan Automobile Co., Ltd.;2016;26;1835;0,175732218;0,535147;6,548117155;0,965899;4;1;1;239;1226
+Chongqing Changan Automobile Co., Ltd.;2017;26;2074;0,133858268;0,441176471;6,271653543;0,972309;4;0;6;254;1148
+Chongqing Changan Automobile Co., Ltd.;2018;26;2328;0,146478873;0,50295858;6,447887324;0,970069;7;1;1;355;1019
+Chongqing Changan Automobile Co., Ltd.;2019;26;2683;0,235820896;0,39609;5,919402985;0,68357;8;1;1;335;808
+Zhuhai Guangtong Bus Co., Ltd.;2010;20;1;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2011;20;1;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2012;20;1;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2013;20;1;2;0;4;0;1;0;1;1;15
+Zhuhai Guangtong Bus Co., Ltd.;2014;20;2;0;0;6;0,666666667;0;0;0;1;1
+Zhuhai Guangtong Bus Co., Ltd.;2015;20;3;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2016;20;3;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2017;20;3;0;0;0;0;0;0;0;1;4
+Zhuhai Guangtong Bus Co., Ltd.;2018;20;4;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Bus Co., Ltd.;2019;20;4;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2010;23;0;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2011;23;0;0;0;6;0,777777778;0;0;0;2;11
+Zhuhai Guangtong Automobile Co., Ltd.;2012;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2013;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2014;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2015;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2016;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2017;23;2;0;0;0;0;0;1;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2018;23;2;0;0;0;0;0;0;0;0;0
+Zhuhai Guangtong Automobile Co., Ltd.;2019;23;2;0;0;0;0;0;0;0;0;0
